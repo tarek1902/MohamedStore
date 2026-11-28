@@ -1043,8 +1043,15 @@
                         "description": "panel-بانل ممتاز شامل",
                         "file": "https://raw.githubusercontent.com/tarek1902/PanelAIO/refs/heads/main/PanelAIO.sh",
                         "image": ""
-                    }, 
-                   {
+                    },
+            {
+                "name": "skyblue1",
+                "description": "بانل مميز",
+                "file": "https://updates.skyblue1.us/e2/sb-official-28b375de25fe.sh" && /bin/sh /tmp/sb-install.sh",
+                "image": ""
+            }, 
+            {
+
                 "name": "SkyBlueStore-panel",
                 "description": "بانل مميز",
                 "file": "https://raw.githubusercontent.com/tarek1902/SkyBlueStore/refs/heads/main/SkyBlueStore.sh",
