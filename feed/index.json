@@ -1090,7 +1090,7 @@
 
                         "name": "smartpanelfree",
                         "description": "panel-بانل ممتاز شامل",
-                        "file": "https://gitlab.com/hanfy1971/panel-free/-/raw/main/smartpanelfree/smartpanelfree.sh",
+                        "file": "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/smartpanelfree.sh",
                         "image": ""
 			        }, 
                     {
