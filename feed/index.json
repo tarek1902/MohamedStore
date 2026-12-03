@@ -101,8 +101,20 @@
             
             },
             {
+                "name": "AISubtitles",
+                "description": "بلجن مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AISubtitles/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+                 "name": "AdenChManager",
+                "description": "بلجن مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AdenChManager/IPK-DB.sh",
+                "image": ""
 
-
+            }, 
+            {
                 "name": "ipaudiopro_1.8",
                 "description": "تشغيل ملفات M3U وملفات اخرى",
                 "file": "https://raw.githubusercontent.com/tarekzoka/ipaudiopro1.2/refs/heads/main/ipaudio_1.8.sh",
