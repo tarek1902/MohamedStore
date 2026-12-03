@@ -21,6 +21,14 @@
                 "description": "بلجن القران الكريم",
                 "file": "https://raw.githubusercontent.com/tarek1902/QuranKareem/refs/heads/main/myinstaller.sh",
                 "image": ""
+				
+				}, 
+            {
+
+                "name": "radio-all-arbic-country",
+                "description": "بلجن الراديو للدول العربيه",
+                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/radio-all-arbic-country/IPK-DB.sh",
+                "image": ""				
             },
             {
                 "name": "IPAudioPro-v2.0",
