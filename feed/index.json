@@ -444,7 +444,15 @@
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/All/MX-HC2-MOD-By-RAED.ipk",
                         "image": ""
                     },
-                    {
+            {
+                "name": "THAMER7",
+                "description": "skin ",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/installer.sh",
+                "image": ""
+            
+            },
+            {
+
                         "name": "BATMAN VPX FHD By Muaath",
                         "description": "سكين SKIN-BATMAN-VPX-FHD-By-Muaath عالي الدقة FHD بتصميم أنيق وخفيف",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/All/SKIN-BATMAN-VPX-FHD-By-Muaath.ipk",
@@ -759,8 +767,16 @@
                         "description": "يعمل على صورة  openatv8.0",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/OpenATV/Skin%20LiiS8%20FHD%2B%20v1.0.ipk",
                         "image": ""
-                    },
-                    {
+                   },
+            {
+                "name": "THAMER7",
+                "description": "skin ",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/installer.sh",
+                "image": ""
+            
+            },
+            {
+
                         "name": "revolution pro full.1.5.Rev.dragon",
                         "description": "سكين revolution-pro_full عالي الدقة FHD بتصميم أنيق وخفيف",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/OpenATV/enigma2-plugin-skin-revolution-pro_full.1.5.Rev.dragon_all.ipk",
