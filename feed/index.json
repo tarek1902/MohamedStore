@@ -149,14 +149,14 @@
            
             },
             {
-
-                "name": "smartpanelfree",
-                "description": "بانل مميز",
-                "file": "https://gitlab.com/hanfy1971/panel-free/-/raw/main/smartpanelfree/smartpanelfree.sh",
+                "name": "E2BissKeysEditor",
+                "description": "بلجن مميز جداا",
+                "file": "https://raw.githubusercontent.com/tarek1902/E2BissKeysEditor/refs/heads/main/tar-gizp.sh",
                 "image": ""
-				
-				},
+           
+            },
             {
+
                 "name": "EnigmaPlay-Repo",
                 "description": "بانل مميز",
                 "file": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/install.sh",
