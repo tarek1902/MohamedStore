@@ -96,7 +96,7 @@
             {
                 "name": "e2player-mohamed-os",
                 "description": "مشاهده افلام",
-                "file": "https://raw.githubusercontent.com/MOHAMED19OS/Install_E2I/refs/heads/main/online-setup.sh",
+                "file": "wget -q "--no-check-certificate" https://raw.githubusercontent.com/MOHAMED19OS/e2iplayer/refs/heads/python3/e2iplayer_install.sh -O - | /bin/sh",
                 "image": ""
             
             },
