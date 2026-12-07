@@ -57,8 +57,16 @@
                 "file": "https://raw.githubusercontent.com/xximhxx/Alkuds-ipaudio-MAC-Xtreme-Player/refs/heads/main/installer.sh",
                 "image": ""
            
+             },
+            {
+                "name": "AudioPulse-THAMER",
+                "description": "صوتيات ثامر متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/refs/heads/main/installer_AudioPulse.sh",
+                "image": ""
+            
             },
             {
+
 
                 "name": "IPAudioPro-Releases",
                 "description": "تشغيل ملفات M3U وملفات اخرى",
