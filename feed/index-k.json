@@ -4,21 +4,73 @@
     "categories": {
         "plugins": [
             {
-                "name": "AJPanel",
+                "name": "AJPanel-10.8.6",
                 "description": "لوحة تحكم شاملة ومدير ملفات وسكربتات وأدوات متقدمة للانيجما2",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/AJPanel.sh",
                 "image": ""
+             },
+            {
+                "name": "arabicsavior",
+                "description": "بلجن اللغه العربيه",
+                "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/arabic-savior/arabicsavior.sh",
+                "image": ""
+            }, 
+            {
+
+                "name": "QuranKareem",
+                "description": "بلجن القران الكريم",
+                "file": "https://raw.githubusercontent.com/tarek1902/QuranKareem/refs/heads/main/myinstaller.sh",
+                "image": ""
+				
+				}, 
+            {
+
+                "name": "radio-all-arbic-country",
+                "description": "بلجن الراديو للدول العربيه",
+                "file": "https://raw.githubusercontent.com/angelheart150/RadioRelay/main/installer.sh",
+                "image": ""				
             },
             {
+                "name": "IPAudioPro-v2.0",
+                "description": "بلجن الصوتيات المميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPro/refs/heads/main/IPAudioPro-v2.0.sh",
+                "image": ""
+           
+            },
+            {
+
                 "name": "Akwam",
                 "description": "بلجن اكوام خاص بالبنل",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/Akwam.zip",
                 "image": ""
+            }, 
+            {
+                "name": "BootLogoSwappe",
+                "description": "صنع ملف بوت لوجو",
+                "file": "https://raw.githubusercontent.com/tarek1902/BootLogoSwappe/refs/heads/main/boot-logo.sh",
+                "image": ""
+
             },
             {
-                "name": "Alkuds ipaudio MAC Xtreme",
+                "name": "Alkuds-iptv",
+                "description": "افضل مشغل ميديا",
+                "file": "https://raw.githubusercontent.com/xximhxx/Alkuds-ipaudio-MAC-Xtreme-Player/refs/heads/main/installer.sh",
+                "image": ""
+           
+             },
+            {
+                "name": "AudioPulse-THAMER",
+                "description": "صوتيات ثامر متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/refs/heads/main/installer_AudioPulse.sh",
+                "image": ""
+            
+            },
+            {
+
+
+                "name": "IPAudioPro-Releases",
                 "description": "تشغيل ملفات M3U وملفات اخرى",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/Alkuds%20ipaudio%20MAC%20Xtreme.sh",  
+                "file": "https://raw.githubusercontent.com/Ahmadarjan1/IPAudioPlus-Releases/refs/heads/main/installer.sh",
                 "image": ""
             }, 
             {
@@ -32,6 +84,41 @@
                 "name": "AlMuazin",
                 "description": "تشغيل ملفات M3U وملفات اخرى",
                 "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/AlMuaddhin/almoaddhin.sh",
+                "image": ""
+
+            }, 
+            {
+                "name": "ipaudiopro_1.9",
+                "description": "تشغيل ملفات M3U وملفات اخرى",
+                "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPro/refs/heads/main/IPAudioPro.sh",
+                "image": ""
+                
+             },
+            {
+                "name": "myhits",
+                "description": "بلجن مميز للاغاني",
+                "file": "https://raw.githubusercontent.com/popking159/myhits/refs/heads/main/myinstaller.sh",
+                "image": ""
+           
+             },
+            {
+                "name": "e2player-mohamed-os",
+                "description": "مشاهده افلام",
+                "file": "https://raw.githubusercontent.com/MOHAMED19OS/e2iplayer/refs/heads/python3/e2iplayer_install.sh",
+                "image": ""
+            
+            },
+            {
+                "name": "AISubtitles",
+                "description": "بلجن مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AISubtitles/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+                 "name": "AdenChManager",
+                "description": "بلجن مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AdenChManager/IPK-DB.sh",
                 "image": ""
 
             }, 
@@ -53,16 +140,31 @@
                 "description": "إصلاح وعرض اللغة العربية بشكل سليم في القوائم والترجمات",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/ArabicSavior.zip",
                 "image": ""
-				
-				},
+			
+            },
             {
-                "name": "smartpanelfree",
-                "description": "بانل مميز",
-                "file": "https://gitlab.com/hanfy1971/panel-free/-/raw/main/smartpanelfree/smartpanelfree.sh",
+                "name": "kanasastream-watch",
+                "description": "مشاهده افلام",
+                "file": "https://kanasastream.online/enigma2/install.sh",
                 "image": ""
-				
-				},
+            
+            },
             {
+                "name": "SimplySports",
+                "description": "ماشاهده اوقات المباريات",
+                "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/SimplySports/SimplySports.sh",
+                "image": ""
+           
+            },
+            {
+                "name": "E2BissKeysEditor",
+                "description": "بلجن مميز جداا",
+                "file": "https://raw.githubusercontent.com/tarek1902/E2BissKeysEditor/refs/heads/main/tar-gizp.sh",
+                "image": ""
+           
+            },
+            {
+
                 "name": "EnigmaPlay-Repo",
                 "description": "بانل مميز",
                 "file": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/install.sh",
@@ -350,7 +452,15 @@
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/All/MX-HC2-MOD-By-RAED.ipk",
                         "image": ""
                     },
-                    {
+            {
+                "name": "THAMER7",
+                "description": "skin ",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/installer.sh",
+                "image": ""
+            
+            },
+            {
+
                         "name": "BATMAN VPX FHD By Muaath",
                         "description": "سكين SKIN-BATMAN-VPX-FHD-By-Muaath عالي الدقة FHD بتصميم أنيق وخفيف",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/All/SKIN-BATMAN-VPX-FHD-By-Muaath.ipk",
@@ -665,8 +775,16 @@
                         "description": "يعمل على صورة  openatv8.0",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/OpenATV/Skin%20LiiS8%20FHD%2B%20v1.0.ipk",
                         "image": ""
-                    },
-                    {
+                   },
+            {
+                "name": "THAMER7",
+                "description": "skin ",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/installer.sh",
+                "image": ""
+            
+            },
+            {
+
                         "name": "revolution pro full.1.5.Rev.dragon",
                         "description": "سكين revolution-pro_full عالي الدقة FHD بتصميم أنيق وخفيف",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/skins/OpenATV/enigma2-plugin-skin-revolution-pro_full.1.5.Rev.dragon_all.ipk",
@@ -871,24 +989,121 @@
                 ]
             }
         ],
-        "tools-panels": [
+        "TOOLS-OSCAM-NCAM": [
             {
-                "name": "panels",
+                "name": "OSCAM-NCAM",
+                "items": [                   
+            {
+                "name": "enigma2-plugin-softcams-ncam-mips",
+                "description": "محاكي اوسكام ايمو",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-ncam-mips_V10.0-r0_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "تثبيت محاكي Ncam v15.8",
+                "description": "سكربت تثبيت وتحديث أحدث إصدار من محاكي الشفرات Ncam",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/Ncam%20v15.8.sh",
+                "image": ""
+            },
+            {
+                "name": "oscam11989",
+                "description": "سكربت تثبيت وتحديث أحدث إصدار من محاكي الشفرات ايمو اوسكام",
+                "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ipk-deb.sh",
+                "image": ""
+            
+            },
+            {
+
+                "name": "Oscam Emu Levi45 v11965",
+                "description": "محاكي أوسكام إيمو محدث بآخر الشفرات وكسر التشفير",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscam-emu-levi45_11965-803_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "Oscam Emu r802 v11878",
+                "description": "محاكي أوسكام إيمو مستقر وسريع في كسر التشفير",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscam_11878-emu-r802_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "Oscam Emu r803 v11886",
+                "description": "محاكي أوسكام إيمو محدث لفتح القنوات الفضائية",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscam_11886-emu-r803_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "Oscam ICam v11725",
+                "description": "محاكي أوسكام آيكام لتشغيل باقات وقنوات ICam",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscamicam_11725-V9-Kitte888-V23Rev_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "Oscam All Images r798 (ARM+MIPS)",
+                "description": "محاكي أوسكام الشامل لجميع الصور ومعالجات ARM و MIPS",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-softcams-oscam-all-images_11.715-emu-r798-arm%2Bmips_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "Oscam All Images r801 (ARM+MIPS)",
+                "description": "أحدث إصدار من أوسكام الشامل المتوافق مع كافة الصور",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-softcams-oscam-all-images_11791-emu-801-arm%2Bmips_all.ipk",
+                "image": ""
+            },
+            {
+                "name": "إصلاح تجمد وانقطاع السيسكام",
+                "description": "ينظف الذاكرة العشوائية من الشفرات القديمة، ويضيف خيارات الثبات لملف الإعدادات، ثم يعيد تشغيل الايمو لتثبيت البث",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/fix_cccam_freeze.sh",
+                "image": ""          
+		    }
+            ]
+            }
+        ],
+        "tools-PANELS": [
+            {
+                "name": "PANELS",
                 "items": [
                     {
-                        "name": "epanel",
+                        "name": "TAREK-PANEL",
                         "description": "panel-بانل ممتاز شامل",
-                        "file": "https://gitlab.com/eliesat/extensions/-/raw/main/epanel/epanel.sh",
+                        "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/MohamedStore-panel/tarek-panel.sh",
+                        "image": ""
+			        }, 
+                    {
+                    
+                        "name": "MagicPanelMax",
+                        "description": "panel-بانل ممتاز شامل",
+                        "file": "https://raw.githubusercontent.com/tarek1902/MagicPanelMax/refs/heads/main/installer.sh",
                         "image": ""
 					},
                     { 
-                    
-                        "name": "smartpanelfree",
+					"name": "epanel",
                         "description": "panel-بانل ممتاز شامل",
-                        "file": "https://gitlab.com/hanfy1971/panel-free/-/raw/main/smartpanelfree/smartpanelfree.sh",
+                        "file": "https://gitlab.com/eliesat/extensions/-/raw/main/epanel/epanel.sh",
+                        "image": ""	
+		            },
+                    { 
+                    
+                        "name": "PanelAIO",
+                        "description": "panel-بانل ممتاز شامل",
+                        "file": "https://raw.githubusercontent.com/tarek1902/PanelAIO/refs/heads/main/PanelAIO.sh",
                         "image": ""
                     },
-                    {
+            {
+                "name": "skyblue1",
+                "description": "بانل مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/SkyBlueStore/refs/heads/main/SkyBlueStore.sh",
+                "image": ""
+            }, 
+            {
+
+                "name": "SkyBlueStore-panel",
+                "description": "بانل مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/SkyBlueStore/refs/heads/main/SkyBlueStore.sh",
+                "image": ""
+           
+            },
+            {
+
                         "name": "EnigmaPlay-Repo",
                         "description": "panel-بانل ممتاز شامل",
                         "file": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/install.sh",
@@ -899,23 +1114,58 @@
                         "description": "panel-بانل ممتاز شامل",
                         "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/EMAILPANEL/Free-Panel.sh",
                         "image": ""
-					},
-                    {
-                        "name": "tarek-panel",
+			},
+            {
+                "name": "mizou1984store",
+                "description": "بانل مميز",
+                "file": "https://raw.githubusercontent.com/mizouh1984/E2Store/refs/heads/main/installer.sh",
+                "image": ""
+           
+            },
+            {
+
+                "name": "online4tech",
+                "description": "بانل مميز",
+                "file": "https://raw.githubusercontent.com/online4tech/Online4Tech-Panel1/refs/heads/main/install.sh",
+                "image": ""
+            
+            },
+            {
+
+                        "name": "smartpanelfree",
                         "description": "panel-بانل ممتاز شامل",
-                        "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/MohamedStore-panel/tarek-panel.sh",
+                        "file": "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/smartpanelfree.sh",
                         "image": ""
-			}, 
-                          {
+			        }, 
+                    {
                         "name": "levi-45-panel",
                         "description": "panel-بانل ممتاز شامل",
                         "file": "https://raw.githubusercontent.com/levi-45/Addon/refs/heads/main/installer.sh",
-
                         "image": ""
+            },
+            {
+                "name": "tspanel",
+                "description": "بانل مميز",
+                "file": "https://dreambox4u.com/emilnabil237/plugins/tspanel/installer.sh",
+                "image": ""
+           
+            },
+            {
+                "name": "satvenuspanel",
+                "description": "بانل مميز",
+                "file": "https://dreambox4u.com/emilnabil237/plugins/satvenuspanel/installer.sh",
+                "image": ""
+            
+            },
+            {
+                "name": "SMART-FREE-PANEL",
+                "description": "بانل مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/SmartAddonspanel/refs/heads/main/SMART-FREE-PANEL/smartpanelfree.sh",
+                "image": ""
+           
+            },
+            {
 
-                 },
-
-                    {
                         "name": "ELISATPANEL",
                         "description": "panel-بانل ممتاز شامل",
                         "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/ELISATPANEL/insal-oldpanel.sh",
@@ -926,12 +1176,59 @@
                         "description": "panel-بانل ممتاز شامل",
                         "file": "https://raw.githubusercontent.com/tarek1902/EnigmaPlay-Repo/refs/heads/main/EnigmaPlay.sh",
                         "image": ""
+					}
+                ]
+            },
+            {
+                "name": "Tooles-ادوات هامه",
+                "items": [
+                    {
+                       "name": "Fox&Anis",
+                        "description": "ملف نظيف في بلجن IPAUDioPRO Foxصوتيات انيس و",
+                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/audio/Fox%26Anis.sh",
+                        "image": ""
 					},
                     {
-                        "name": "CiefpsettingsPanel",
-                        "description": "panel-بانل ممتاز شامل",
-                        "file": "https://raw.githubusercontent.com/ciefp/CiefpsettingsPanel/main/installer.sh.sh",
+                        "name": "serviceapp",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/tarekzoka/serviceapp/refs/heads/main/serviceapp.sh",
                         "image": ""
+					},
+                    {
+                        "name": "password-to-root",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/tarekzoka/enigma2-servise/main/change-password-to-root.sh",
+						  "image": ""
+					},
+                    {
+                        "name": "ArabicSavior2",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/tarekzoka/ArabicSavior/main/ArabicSavior2.sh",
+						  "image": ""
+					},
+                    {
+                        "name": "repair-hdd",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/tarekzoka/enigma2-servise/refs/heads/main/repair-hdd.sh",
+						  "image": ""
+					},
+                    {
+                        "name": "TOOLSvertualkeyboard",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/tarekzoka/Tooles/main/TOOLSvertualkeyboard.sh",
+						  "image": ""
+					},
+                    {
+                        "name": "installer-ar",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/biko-73/AjPanel/main/installer-ar.sh",
+                        "image": ""
+					},
+                    {
+                        "name": "wget-curl-opkg",
+                        "description": "tooles-ادوات هامه",
+                        "file": "https://raw.githubusercontent.com/tarekzoka/Tooles/main/1TOOL-wget-curl-opkg-toles.sh",
+                         "image": ""
                     },
                     {
                    
@@ -950,7 +1247,7 @@
                         "description": "ملف نظيف في بلجن IPAUDioPRO Foxصوتيات انيس و",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/audio/Fox%26Anis.sh",
                         "image": ""
-						},
+					},
                     {
                    
                         "name": "Fox-Anis-ahmad yahia-Quran",
