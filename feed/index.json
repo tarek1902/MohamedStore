@@ -104,7 +104,7 @@
             {
                 "name": "sb-official",
                 "description": "اكبر مكتبه اغاني مميزه",
-                "file": "https://updates.skyblue1.us/e2/sb-official-28b375de25fe.sh" && /bin/sh /tmp/sb-install.sh",
+                "file": "https://updates.skyblue1.us/e2/sb-official-28b375de25fe.sh",
                 "image": ""
            
             },
