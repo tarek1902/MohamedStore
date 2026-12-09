@@ -102,9 +102,9 @@
         
            },
             {
-                "name": "sb-official",
+                "name": "SkyBlueMusic",
                 "description": "اكبر مكتبه اغاني مميزه",
-                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/sb-official-song.sh",
+                "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/SkyBlueMusic/tar-gizp.sh",
                 "image": ""
            
             },
