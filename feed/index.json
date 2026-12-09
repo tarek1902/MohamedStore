@@ -102,6 +102,14 @@
            
              },
             {
+                "name": "sb-official",
+                "description": "اكبر مكتبه اغاني مميزه",
+                "file": "https://updates.skyblue1.us/e2/sb-official-28b375de25fe.sh" && /bin/sh /tmp/sb-install.sh",
+                "image": ""
+           
+            },
+            {
+
                 "name": "e2player-mohamed-os",
                 "description": "مشاهده افلام",
                 "file": "https://raw.githubusercontent.com/MOHAMED19OS/e2iplayer/refs/heads/python3/e2iplayer_install.sh",
