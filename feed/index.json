@@ -1112,6 +1112,13 @@
            
             },
             {
+                "name": "Arian7s-panel",
+                "description": "بانل ممتاز",
+                "file": "https://raw.githubusercontent.com/Arian7s/AddonsDownloader/refs/heads/main/installer.sh",
+                "image": ""
+            
+            },
+            {
 
                         "name": "EnigmaPlay-Repo",
                         "description": "panel-بانل ممتاز شامل",
