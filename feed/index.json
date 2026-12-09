@@ -100,8 +100,16 @@
                 "file": "https://raw.githubusercontent.com/popking159/myhits/refs/heads/main/myinstaller.sh",
                 "image": ""
         
+           },
+            {
+                "name": "sb-official",
+                "description": "اكبر مكتبه اغاني مميزه",
+                "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/sb-official-song.sh",
+                "image": ""
+           
             },
             {
+
 
                 "name": "e2player-mohamed-os",
                 "description": "مشاهده افلام",
