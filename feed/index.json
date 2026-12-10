@@ -133,6 +133,14 @@
             
             },
             {
+                "name": "TARGMLI",
+                "description": "ترجمه فوريه روعه",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/tarjimli/installer.sh",
+                "image": ""
+            
+            },
+            {
+
                  "name": "AdenChManager",
                 "description": "بلجن مميز",
                 "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AdenChManager/IPK-DB.sh",
