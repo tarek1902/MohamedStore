@@ -1183,6 +1183,14 @@
            
             },
             {
+                 "name": "THAMER-PANEL",
+                "description": " إضافات ثامر المميزه بلجن مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/thamer%20panel.sh",
+                "image": ""
+
+            }, 
+            {
+
                 "name": "satvenuspanel",
                 "description": "بانل مميز",
                 "file": "https://dreambox4u.com/emilnabil237/plugins/satvenuspanel/installer.sh",
