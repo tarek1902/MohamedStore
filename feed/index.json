@@ -36,8 +36,17 @@
                 "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPro/refs/heads/main/IPAudioPro-v2.0.sh",
                 "image": ""
            
+            
             },
             {
+                "name": "UltraAudio",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/tarek1902/UltraAudio/refs/heads/main/install.sh",
+                "image": ""
+            
+            },
+            {
+
 
                 "name": "Akwam",
                 "description": "بلجن اكوام خاص بالبنل",
