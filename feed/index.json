@@ -67,8 +67,16 @@
                 "file": "https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/main/installer.sh",
                 "image": ""
             
+             },
+            {
+                "name": "THAMER-EPGE-ASHRY",
+                "description": "دليل اكتروني مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh",
+                "image": ""
+            
             },
             {
+
 
                 "name": "BootLogoSwappe",
                 "description": "صنع ملف بوت لوجو",
