@@ -176,12 +176,6 @@
                 "description": "تشغيل ملفات M3U وملفات اخرى",
                 "file": "https://raw.githubusercontent.com/tarekzoka/IPAudioPlus/refs/heads/main/installer.sh",
                 "image": ""
-            },
-            {
-                "name": "Arabic Savior",
-                "description": "إصلاح وعرض اللغة العربية بشكل سليم في القوائم والترجمات",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/ArabicSavior.zip",
-                "image": ""
 			
             },
             {
