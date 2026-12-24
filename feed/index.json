@@ -1038,7 +1038,7 @@
                 "name": "OSCAM-NCAM",
                 "items": [                   
             {
-                "name": "enigma2-plugin-softcams-oscam",
+                "name": "OSCAM-LAST",
                 "description": "محاكي اوسكام ايمو",
                 "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ipk-deb.sh",
                 "image": ""
@@ -1046,7 +1046,7 @@
             {
                 "name": "تثبيت محاكي Ncam v16.2",
                 "description": "سكربت تثبيت وتحديث أحدث إصدار من محاكي الشفرات Ncam",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/Ncam%20v15.8.sh",
+                "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ncam-IPK-DB.sh",
                 "image": ""
             },
             {
@@ -1361,9 +1361,9 @@
                 ]
             },
             {
-                "name": "تثبيت محاكي Ncam v15.8",
+                "name": "تثبيت محاكي Ncam v16.2",
                 "description": "سكربت تثبيت وتحديث أحدث إصدار من محاكي الشفرات Ncam",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/Ncam%20v15.8.sh",
+                "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ncam-IPK-DB.sh",
                 "image": ""
             },
             {
