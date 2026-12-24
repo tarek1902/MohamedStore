@@ -46,6 +46,14 @@
             
             },
             {
+                "name": "ipaudio7-islam-slama",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/tarek1902/ipaudio7-islam-slama/refs/heads/main/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+
 
 
                 "name": "Akwam",
