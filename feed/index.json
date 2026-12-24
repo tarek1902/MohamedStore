@@ -31,6 +31,14 @@
                 "image": ""				
             },
             {
+                "name": "IPAudioPRO-V2.5",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPRO-V2.5/refs/heads/main/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+
                 "name": "IPAudioPro-v2.0",
                 "description": "بلجن الصوتيات المميز",
                 "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPro/refs/heads/main/IPAudioPro-v2.0.sh",
