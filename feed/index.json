@@ -46,9 +46,6 @@
             }, 
             {
 
-
-
-
                 "name": "radio-all-arbic-country",
                 "description": "بلجن الراديو للدول العربيه",
                 "file": "https://raw.githubusercontent.com/angelheart150/RadioRelay/main/installer.sh",
@@ -69,8 +66,16 @@
                 "image": ""
            
             
+           },
+            {
+                "name": "audioshift",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://xfayez95.github.io/audioshift/installer.sh",
+                "image": ""
+            
             },
             {
+
                 "name": "UltraAudio",
                 "description": "صوتيات متطابقه مع المصدر",
                 "file": "https://raw.githubusercontent.com/tarek1902/UltraAudio/refs/heads/main/install.sh",
