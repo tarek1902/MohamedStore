@@ -36,8 +36,16 @@
                 "file": "https://raw.githubusercontent.com/tarek1902/online4tech-web-control/refs/heads/main/IPK-DB.sh ",
                 "image": ""
 
+            },
+            {
+                 "name": "web-control-furylink",
+                "description": "تحكم كامل من خلال الموبايل",
+                "file": "https://raw.githubusercontent.com/tarek1902/web-control-furylink/refs/heads/main/IPK-DB.sh ",
+                "image": ""
+
             }, 
             {
+
 
 
 
