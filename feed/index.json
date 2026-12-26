@@ -22,8 +22,16 @@
                 "file": "https://raw.githubusercontent.com/tarek1902/QuranKareem/refs/heads/main/myinstaller.sh",
                 "image": ""
 				
-				}, 
+				},
             {
+                 "name": "REMOT-CONTROL-ghassan",
+                "description": "تحكم كامل من خلال الموبايل",
+                "file": "https://raw.githubusercontent.com/tarek1902/REMOT-CONTROL-ghassan/refs/heads/main/IPK-DB.sh ",
+                "image": ""
+
+            }, 
+            {
+
 
                 "name": "radio-all-arbic-country",
                 "description": "بلجن الراديو للدول العربيه",
