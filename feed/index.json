@@ -29,8 +29,16 @@
                 "file": "https://raw.githubusercontent.com/tarek1902/REMOT-CONTROL-ghassan/refs/heads/main/IPK-DB.sh ",
                 "image": ""
 
+            },
+            {
+                 "name": "online4tech-web-control",
+                "description": "تحكم كامل من خلال الموبايل",
+                "file": "https://raw.githubusercontent.com/tarek1902/online4tech-web-control/refs/heads/main/IPK-DB.sh ",
+                "image": ""
+
             }, 
             {
+
 
 
                 "name": "radio-all-arbic-country",
