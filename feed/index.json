@@ -83,9 +83,9 @@
             
             },
             {
-                "name": "ipaudio7-islam-slama",
+                "name": "audioshift-tarek",
                 "description": "صوتيات متطابقه مع المصدر",
-                "file": "https://raw.githubusercontent.com/tarek1902/ipaudio7-islam-slama/refs/heads/main/IPK-DB.sh",
+                "file": "https://raw.githubusercontent.com/tarek1902/audioshift/refs/heads/main/IPK-DB.sh",
                 "image": ""
             
             },
