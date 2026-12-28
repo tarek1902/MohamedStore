@@ -3092,8 +3092,80 @@
                 "description": "إصلاح وعرض اللغة العربية بشكل سليم في القوائم والترجمات",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/novaler/ArabicSavior-1.3.tar.gz",
                 "image": ""
-            },
-            {
+           },
+        {
+          "name": "Airnet-Fn",
+          "version": "1.0",
+          "description": "Airnet-Fn",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/airnet-fn.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/airnet-fn.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Beengo",
+          "version": "1.0",
+          "description": "Beengo",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/beengo.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/beengo.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ipaudioplus",
+          "version": "1.0",
+          "description": "ipaudioplus",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipaudioplus.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipaudioplus.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ipsat",
+          "version": "1.0",
+          "description": "ipsat",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipsat.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipsat.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NovaCamPro",
+          "version": "1.0",
+          "description": "NovaCamPro",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novacampro.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novacampro.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NovalerTv",
+          "version": "1.0",
+          "description": "NovalerTv",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novalertv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novalertv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NovaTv",
+          "version": "1.0",
+          "description": "NovaTv",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novatv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novatv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SupTv",
+          "version": "1.0",
+          "description": "SupTv",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/suptv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/suptv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Total90",
+          "version": "1.0",
+          "description": "Total90",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/total90.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/total90.sh -O - | /bin/sh"
+        },
+        {
                 "name": "KeyAdder",
                 "description": "اضافة وتحديث الشفرات",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/novaler/KeyAdder.tar.gz",
