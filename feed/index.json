@@ -267,19 +267,19 @@
             {
                 "name": "Ciefp Plugins",
                 "description": "لوحة إضافات Ciefp",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/Ciefp%20Plugins.sh",
+                "file": "https://raw.githubusercontent.com/ciefp/CiefpPlugins/main/installer.sh",
                 "image": ""
             },
             {
                 "name": "CiefpChannelManager",
                 "description": "مدير القنوات",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/CiefpChannelManager.sh",
+                "file": "https://raw.githubusercontent.com/ciefp/CiefpChannelManager/main/installer.sh",
                 "image": ""
             },
             {
                 "name": "CiefpE2editor",
                 "description": "محرر قنوات دون الحاجة للكمبيوتر",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/CiefpE2editor.sh",
+                "file": "https://raw.githubusercontent.com/ciefp/Ciefpe2editor/main/installer.sh",
                 "image": ""
             },
             {
