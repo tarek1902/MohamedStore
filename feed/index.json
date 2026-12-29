@@ -1004,6 +1004,25 @@
                 "image": ""
             },
             {
+                "name": "إصلاح تجمد وانقطاع السيسكام",
+                "description": "ينظف الذاكرة العشوائية من الشفرات القديمة، ويضيف خيارات الثبات لملف الإعدادات، ثم يعيد تشغيل الايمو لتثبيت البث",
+                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/fix_cccam_freeze.sh",
+                "image": ""          
+		    }
+            ]
+            }
+        ],
+        "plugis-media": [
+            {
+                "name": "media",
+                "items": [
+                    {
+                        "name": "TAREK-PANEL",
+                        "description": "panel-بانل ممتاز شامل",
+                        "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/MohamedStore-panel/tarek-panel.sh",
+                        "image": ""
+			        }, 
+                    {
                 "name": "FootOnSat",
                 "description": "جدول مباريات اليوم والقنوات الناقلة والمعلقين والترددات مباشرة",
                 "file": "https://github.com/wwwgoper77-wq/MohamedStore/releases/download/v1.0/FootOnSat.plugin.zip",
@@ -2064,25 +2083,6 @@
                         "description": "بورتال بلجن xstreamity مع صلاحيىة الانتهاء",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/portals/tvmate_portal_1.sh",
                         "image": ""
-                    },
-                    {
-                   
-                        "name": "Fox-Anis-ahmad yahia-Quran",
-                        "description": "صوتيات شاملة فوكس- انيس - احمد يحيى - اذاعة القران الكريم",
-                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/audio/Fox-Anis-ahmad%20yahia-Quran.sh",
-                        "image": ""
-						}
-                ]
-            },
-            {
-                "name": "iptv",
-                "items": [
-                    {
-                        "name": "cord_cutter_portal",
-                        "description": "بورتال بلجن xstreamity مع صلاحيىة الانتهاء",
-                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/portals/cord_cutter_portal.sh",
-                        "image": ""
-                 
                     },
                     {
                         "name": "tvmate_portal_2",
