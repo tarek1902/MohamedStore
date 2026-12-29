@@ -2066,6 +2066,25 @@
                         "image": ""
                     },
                     {
+                   
+                        "name": "Fox-Anis-ahmad yahia-Quran",
+                        "description": "صوتيات شاملة فوكس- انيس - احمد يحيى - اذاعة القران الكريم",
+                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/audio/Fox-Anis-ahmad%20yahia-Quran.sh",
+                        "image": ""
+						}
+                ]
+            },
+            {
+                "name": "iptv",
+                "items": [
+                    {
+                        "name": "cord_cutter_portal",
+                        "description": "بورتال بلجن xstreamity مع صلاحيىة الانتهاء",
+                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/portals/cord_cutter_portal.sh",
+                        "image": ""
+                 
+                    },
+                    {
                         "name": "tvmate_portal_2",
                         "description": "بورتال بلجن xstreamity مع صلاحيىة الانتهاء",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/portals/tvmate_portal_2.sh",
