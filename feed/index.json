@@ -1009,13 +1009,10 @@
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/fix_cccam_freeze.sh",
                 "image": ""
                     }
-                ]
-            },
-            {
-        "plugis-media": [
-            {
+                {
                 "name": "media",
                 "items": [
+                    },
                     {
                         "name": "TAREK-PANEL",
                         "description": "panel-بانل ممتاز شامل",
