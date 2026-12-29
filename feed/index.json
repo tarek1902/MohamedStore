@@ -286,567 +286,567 @@
           "name": "horoscope",
           "version": "1.0",
           "description": "horoscope",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/horoscope/refs/heads/main/horoscope.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/horoscope/refs/heads/main/horoscope.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "HolidayCountdown",
           "version": "1.0",
           "description": "HolidayCountdown",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/HolidayCountdown/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/HolidayCountdown/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "ImagesDownloader - Mod Emil Nabil",
           "version": "1.0",
           "description": "ImagesDownloader - Mod Emil Nabil",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/ImagesDownloader/ImagesDownloader.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/ImagesDownloader/ImagesDownloader.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Internet-SpeedTest",
           "version": "1.0",
           "description": "Internet-SpeedTest",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/internet-speedtest.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/internet-speedtest.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "IP_Checker",
           "version": "1.0",
           "description": "IP_Checker",
-          "url": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/IP_Checker.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/IP_Checker.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "KeyAdder",
           "version": "1.0",
           "description": "KeyAdder",
-          "url": "wget https://raw.githubusercontent.com/fairbird/KeyAdder/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/fairbird/KeyAdder/main/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "LiveFeed",
           "version": "1.0",
           "description": "LiveFeed",
-          "url": "wget https://live-feed.net/enigma2/installer.sh -O - | /bin/sh",
+          "file": "https://live-feed.net/enigma2/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "levi45-freeserver",
           "version": "1.0",
           "description": "levi45-freeserver",
-          "url": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-freeserver/levi45-freeserver.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-freeserver/levi45-freeserver.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "levi45-free-iptv",
           "version": "1.0",
           "description": "levi45-free-iptv",
-          "url": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-free-iptv/levi45-freeiptv.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-free-iptv/levi45-freeiptv.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "levi45-settings",
           "version": "1.0",
           "description": "levi45-settings",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/levi45-settings/levi45-settings.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/levi45-settings/levi45-settings.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "Mawaqit",
           "version": "1.0",
           "description": "Mawaqit",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/Mawaqit/Mawaqit.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/Mawaqit/Mawaqit.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "MenuSort",
           "version": "1.0",
           "description": "MenuSort",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/menusort.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/menusort.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "MmPicons",
           "version": "1.0",
           "description": "MmPicons",
-          "url": "wget https://raw.githubusercontent.com/Belfagor2005/mmPicons/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/Belfagor2005/mmPicons/main/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "MyCam-Plugin",
           "version": "1.0",
           "description": "MyCam-Plugin",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/mycam/installer.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/mycam/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "MultiCamAdder_by-Emil",
           "version": "1.0",
           "description": "MultiCamAdder_by-Emil",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiCamAdder/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiCamAdder/installer.sh -O - | /bin/sh",
           "image": ""
         },
         {
           "name": "Multi-Iptv-Adder_by-Emil",
           "version": "1.0",
           "description": "Multi-Iptv-Adder_by-Emil",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiIptvAdder/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiIptvAdder/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "my translator_by Ismail elkhooly",
           "version": "1.0",
           "description": "my translator_by Ismail elkhooly",
-          "url": "wget https://raw.githubusercontent.com/islam-2412/mytrans/main/fury/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/islam-2412/mytrans/main/fury/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Net Usage Pro",
           "version": "1.0",
           "description": "Net Usage Pro",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/netusagepro/netusagepro.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/netusagepro/netusagepro.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "NewVirtualkeyBoard",
           "version": "1.0",
           "description": "NewVirtualkeyBoard",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/NewVirtualKeyBoard/installer.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/NewVirtualKeyBoard/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "NumberZapExt",
           "version": "1.0",
           "description": "NumberZapExt",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/NumberZapExt/NumberZapExt.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/NumberZapExt/NumberZapExt.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "ONEupdater",
           "version": "1.0",
           "description": "ONEupdater",
-          "url": "wget https://raw.githubusercontent.com/Sat-Club/ONEupdaterE2/main/installer.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/Sat-Club/ONEupdaterE2/main/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Oaweather by iet5",
           "version": "1.0",
           "description": "Oaweather by iet5",
-          "url": "wget https://raw.githubusercontent.com/Saiedf/OAWeatheriet5/main/installer_oaweatheriet5_auto.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/Saiedf/OAWeatheriet5/main/installer_oaweatheriet5_auto.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "Ozeta-Skins-Setup",
           "version": "1.0",
           "description": "Ozeta-Skins-Setup",
-          "url": "wget https://raw.githubusercontent.com/emil237/skins-enigma2/main/PLUGIN_Skin-ozeta.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/skins-enigma2/main/PLUGIN_Skin-ozeta.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "PiconMaker",
           "version": "1.0",
           "description": "PiconMaker",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/piconmaker/piconmaker.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/piconmaker/piconmaker.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "PiconsRename",
           "version": "1.0",
           "description": "PiconsRename",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PiconsRename/PiconsRename.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PiconsRename/PiconsRename.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "PluginBrowser-Grid_All-Py3  ( OpenBH-Vix-Pli )",
           "version": "1.0",
           "description": "PluginBrowser-Grid_All-Py3  ( OpenBH-Vix-Pli )",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "PluginBrowser-Grid-V2_All-Py3  ( OpenBH-Vix-Pli )",
           "version": "1.0",
           "description": "PluginBrowser-Grid-V2_All-Py3  ( OpenBH-Vix-Pli )",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-v2.sh -O - | /bin/sh",
-          "  "image": ""
+          "file": " https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-v2.sh -O - | /bin/sh",
+       "image": ""
         },
         {
           "name": "PluginBrowser-Grid-Pli_8.3",
           "version": "1.0",
           "description": "PluginBrowser-Grid-Pli_8.3",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-pli_8.3.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-pli_8.3.sh -O - | /bin/sh",
               "image": ""
         },
         {
           "name": "PluginMover",
           "version": "1.0",
           "description": "PluginMover",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/pluginmover/installer.sh -O - | /bin/sh",
+          "file": "http://dreambox4u.com/emilnabil237/plugins/pluginmover/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "PluginSkinMover",
           "version": "1.0",
           "description": "PluginSkinMover",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/pluginskinmover/installer.sh -O - | /bin/sh",
+          "file": "http://dreambox4u.com/emilnabil237/plugins/pluginskinmover/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "QuadPip",
           "version": "1.0",
           "description": "QuadPip",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/QuadPip/QuadPip.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/QuadPip/QuadPip.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Quran-karem",
           "version": "1.0",
           "description": "Quran-karem",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/quran/installer.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/quran/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Quran-karem_v2.2",
           "version": "1.0",
           "description": "Quran-karem_v2.2",
-          "url": "wget https://raw.githubusercontent.com/emil237/quran/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/quran/main/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "QuickSignal - iet5",
           "version": "1.0",
           "description": "QuickSignal - iet5",
-          "url": "wget https://raw.githubusercontent.com/Saiedf/QuickSignalIet5/main/installer_quicksignaliet5_auto.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/Saiedf/QuickSignalIet5/main/installer_quicksignaliet5_auto.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "RaedQuickSignal",
           "version": "1.0",
           "description": "RaedQuickSignal",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/RaedQuickSignal/installer.sh -O - | /bin/sh",
+         "file": "https://dreambox4u.com/emilnabil237/plugins/RaedQuickSignal/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "SatelliWebLiveFeeds_py3.12",
           "version": "1.0",
           "description": "SatelliWebLiveFeeds_py3.12",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.12.sh -O - | /bin/sh",
+         "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.12.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "SatelliWebLiveFeeds_py3.13",
           "version": "1.0",
           "description": "SatelliWebLiveFeeds_py3.13",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.13.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.13.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "ScreenNames",
           "version": "1.0",
           "description": "ScreenNames",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screennames/screennames.sh -O - | /bin/sh",
+        "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screennames/screennames.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Screen-Recorder",
           "version": "1.0",
           "description": "Screen-Recorder",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screenrecorder/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screenrecorder/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "ScSearch",
           "version": "1.0",
           "description": "ScSearch",
-          "url": "wget https://raw.githubusercontent.com/OwnerPlugins/scsearch/main/installer.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/OwnerPlugins/scsearch/main/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "ServerColoring",
           "version": "1.0",
           "description": "ServerColoring",
-          "url": "wget https://github.com/islam-2412/ServerColoring/raw/refs/heads/main/fury/installer.sh -O - | /bin/sh",
+         "file": "https://github.com/islam-2412/ServerColoring/raw/refs/heads/main/fury/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "ServiceScanUpdates",
           "version": "1.0",
           "description": "ServiceScanUpdates",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/servicescanupdates/servicescanupdates.sh -O - | /bin/sh",
+         "file": "https://dreambox4u.com/emilnabil237/plugins/servicescanupdates/servicescanupdates.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "ServiceScanUpdates - iet5",
           "version": "1.0",
           "description": "ServiceScanUpdates - iet5",
-          "url": "wget https://raw.githubusercontent.com/Saiedf/ServiceScanUpdatesIet5/main/installer_servicescanupdatesiet5_auto.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/Saiedf/ServiceScanUpdatesIet5/main/installer_servicescanupdatesiet5_auto.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "SetPicon - modded by Emil",
           "version": "1.0",
           "description": "SetPicon - modded by Emil",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/setpicon/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/setpicon/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "scriptexecuter",
           "version": "1.0",
           "description": "scriptexecuter",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/scriptexecuter/installer.sh -O - | /bin/sh",
+          "file": "http://dreambox4u.com/emilnabil237/plugins/scriptexecuter/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "showclock",
           "version": "1.0",
           "description": "showclock",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/showclock/showclock.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/showclock/showclock.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Sherlockmod",
           "version": "1.0",
           "description": "Sherlockmod",
-          "url": "wget https://raw.githubusercontent.com/emil237/sherlockmod/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/sherlockmod/main/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "SilentRunner",
           "version": "1.0",
           "description": "SilentRunner",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SilentRunner/SilentRunner.sh -O - | /bin/sh",
+         "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SilentRunner/SilentRunner.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "SimplySports",
           "version": "1.0",
           "description": "SimplySports",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SimplySports/SimplySports.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SimplySports/SimplySports.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "SuperBackupImages_by Emil Nabil",
           "version": "1.0",
           "description": "SuperBackupImages_by Emil Nabil",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SuperBackupImages/SuperBackupImages.sh -O - | /bin/sh",
+         "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SuperBackupImages/SuperBackupImages.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Simple-Zoom-Panel",
           "version": "1.0",
           "description": "Simple-Zoom-Panel",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/simple-zoom-panel/installer.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/simple-zoom-panel/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Spinner-Selector-All-Pythin",
           "version": "1.0",
           "description": "Spinner-Selector-All-Pythin",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SpinnerSelector/spinner-selector.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SpinnerSelector/spinner-selector.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "SubsSupport_1.5.8-r9",
           "version": "1.0",
           "description": "SubsSupport_1.5.8-r9",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/SubsSupport/installer1.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/SubsSupport/installer1.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "SubsSupport_by-m.nasr",
           "version": "1.0",
           "description": "SubsSupport_by-m.nasr",
-          "url": "wget https://github.com/popking159/ssupport/raw/main/subssupport-install.sh -O - | /bin/sh",
+          "file": "https://github.com/popking159/ssupport/raw/main/subssupport-install.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "SubsSupport_2.1",
           "version": "1.0",
           "description": "SubsSupport_2.1",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/SubsSupport/subssupport_2.1.sh -O - | /bin/sh",
+          "file": "https://dreambox4u.com/emilnabil237/plugins/SubsSupport/subssupport_2.1.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "SubsSupportPro",
           "version": "1.0",
           "description": "SubsSupportPro",
-          "url": "wget https://github.com/popking159/SubsSupportPro/raw/main/subssupportpro-install.sh -O - | /bin/sh",
+          "file": "https://github.com/popking159/SubsSupportPro/raw/main/subssupportpro-install.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "TMBD",
           "version": "1.0",
           "description": "TMBD",
-          "url": "wget https://raw.githubusercontent.com/biko-73/TMBD/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/biko-73/TMBD/main/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "Tmdb",
           "version": "1.0",
           "description": "Tmdb",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/tmdb.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/tmdb.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "TheWeather-iet5",
           "version": "1.0",
           "description": "TheWeather-iet5",
-          "url": "wget https://raw.githubusercontent.com/Saiedf/TheWeatherIet5/main/installer_theweatheriet5_auto.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/Saiedf/TheWeatherIet5/main/installer_theweatheriet5_auto.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "TvManager",
           "version": "1.0",
           "description": "TvManager",
-          "url": "wget https://raw.githubusercontent.com/Belfagor2005/tvManager/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/Belfagor2005/tvManager/main/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "TvSettings",
           "version": "1.0",
           "description": "TvSettings",
-          "url": "wget https://raw.githubusercontent.com/Belfagor2005/tvSettings/main/installer.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/Belfagor2005/tvSettings/main/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "uninstaller-Plugins",
           "version": "1.0",
           "description": "uninstaller-Plugins",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/unstaller-plugins/installer.sh -O - | /bin/sh",
+         "file": "http://dreambox4u.com/emilnabil237/plugins/unstaller-plugins/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Wireguard-Vpn",
           "version": "1.0",
           "description": "Wireguard-Vpn",
-          "url": "wget https://github.com/m4dhouse/Wireguard-Vpn/raw/refs/heads/python-3.13/WireGuard.sh -O - | /bin/sh",
+          "file": "https://github.com/m4dhouse/Wireguard-Vpn/raw/refs/heads/python-3.13/WireGuard.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Wifi-Manager",
           "version": "1.0",
           "description": "Wifi-Manager",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/wifimanager/wifimanager.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/wifimanager/wifimanager.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "WeatherMsn",
           "version": "1.0",
           "description": "WeatherMsn",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/weathermsn/installer.sh -O - | /bin/sh",
+         "file": "http://dreambox4u.com/emilnabil237/plugins/weathermsn/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "WeatherPlugin",
           "version": "1.0",
           "description": "WeatherPlugin",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/weatherplugin/installer.sh -O - | /bin/sh",
+         "file": "http://dreambox4u.com/emilnabil237/plugins/weatherplugin/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "WeatherPlugin-Icons",
           "version": "1.0",
           "description": "WeatherPlugin-Icons",
-          "url": "wget http://dreambox4u.com/emilnabil237/plugins/weatherplugin-icons/installer.sh -O - | /bin/sh",
+        "file": "http://dreambox4u.com/emilnabil237/plugins/weatherplugin-icons/installer.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "WorldCam",
           "version": "1.0",
           "description": "WorldCam",
-          "url": "wget https://raw.githubusercontent.com/Belfagor2005/WorldCam/main/installer.sh -O - | /bin/sh",
+        "file": "https://raw.githubusercontent.com/Belfagor2005/WorldCam/main/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "XmlUpdate by iet5",
           "version": "1.0",
           "description": "XmlUpdate by iet5",
-          "url": "wget https://raw.githubusercontent.com/Saiedf/XMLUpdateByIet5/main/installer_xmlupdatebyiet5_auto.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/Saiedf/XMLUpdateByIet5/main/installer_xmlupdatebyiet5_auto.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "xtraevent_3.3",
           "version": "1.0",
           "description": "xtraevent_3.3",
-          "url": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraevent_3.3.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/emil237/download-plugins/main/xtraevent_3.3.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "xtraevent_4.2",
           "version": "1.0",
           "description": "xtraevent_4.2",
-          "url": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.2.sh -O - | /bin/sh",
+          "file": "https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.2.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "xtraevent_4.5",
           "version": "1.0",
           "description": "xtraevent_4.5",
-          "url": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.5.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.5.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Xtraevent_4.6",
           "version": "1.0",
           "description": "Xtraevent_4.6",
-          "url": "wget https://github.com/emil237/download-plugins/raw/main/Xtraevent-v4.6.sh -O - | /bin/sh",
+          "file": "https://github.com/emil237/download-plugins/raw/main/Xtraevent-v4.6.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "xtraevent_6.798",
           "version": "1.0",
           "description": "xtraevent_6.798",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent_6.798.sh -O - | /bin/sh",
+       "file": "https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent_6.798.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "xtraevent_6.805",
           "version": "1.0",
           "description": "xtraevent_6.805",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.805.sh -O - | /bin/sh",
+       "file": "https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.805.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "xtraevent_6.820_All-Python",
           "version": "1.0",
           "description": "xtraevent_6.820_All-Python",
-          "url": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.820.sh -O - | /bin/sh",
+        "file": "https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.820.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "xtraevent_6.840_PY3",
           "version": "1.0",
           "description": "xtraevent_6.840_PY3",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent/xtraevent-6.840.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent/xtraevent-6.840.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "xtraevent_6.890_All-Python",
           "version": "1.0",
           "description": "xtraevent_6.890_All-Python",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent-6.890.sh -O - | /bin/sh",
+          "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent-6.890.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "xtraevent_by-m.nasr",
           "version": "1.0",
           "description": "xtraevent_by-m.nasr",
-          "url": "wget https://github.com/popking159/xtraeventplugin/raw/main/xtraevent-install.sh -O - | /bin/sh",
+        "file": "https://github.com/popking159/xtraeventplugin/raw/main/xtraevent-install.sh -O - | /bin/sh",
            "image": ""
         },
         {
           "name": "YoureWatching",
           "version": "1.0",
           "description": "YoureWatching",
-          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/YoureWatching/YoureWatching.sh -O - | /bin/sh",
+         "file": "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/YoureWatching/YoureWatching.sh -O - | /bin/sh",
             "image": ""
         },
         {
           "name": "Zip2Pkg-Converter",
           "version": "1.0",
           "description": "Zip2Pkg-Converter",
-          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/Zip2Pkg/installer.sh -O - | /bin/sh",
+         "file": "https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/Zip2Pkg/installer.sh -O - | /bin/sh",
            "image": ""
         },
         {
