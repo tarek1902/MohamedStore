@@ -1976,7 +1976,224 @@
                         "file": "https://raw.githubusercontent.com/tarekzoka/Tooles/main/1TOOL-wget-curl-opkg-toles.sh",
                          "image": ""
                     },
-                    {
+        {
+          "name": "Backup-hotkey",
+          "version": "1.0",
+          "description": "Backup-hotkey",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-hotkey.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-hotkey.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-network",
+          "version": "1.0",
+          "description": "Backup-network",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-network.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-network.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-softcams",
+          "version": "1.0",
+          "description": "Backup-softcams",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-softcams.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-softcams.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-tuner",
+          "version": "1.0",
+          "description": "Backup-tuner",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-tuner.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-tuner.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-bouquetmakerxtream",
+          "version": "1.0",
+          "description": "Backup-my-bouquetmakerxtream",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-bouquetmakerxtream.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-bouquetmakerxtream.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-ip2sat-server",
+          "version": "1.0",
+          "description": "Backup-my-ip2sat-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ip2sat-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ip2sat-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-ipaudio-server",
+          "version": "1.0",
+          "description": "Backup-my-ipaudio-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ipaudio-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ipaudio-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-ipaudiopro-server",
+          "version": "1.0",
+          "description": "Backup-my-ipaudiopro-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ipaudiopro-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ipaudiopro-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-jediplaylists",
+          "version": "1.0",
+          "description": "Backup-my-jediplaylists",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-jediplaylists.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-jediplaylists.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-multistalkerpro",
+          "version": "1.0",
+          "description": "Backup-my-multistalkerpro",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-multistalkerpro.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-multistalkerpro.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-Subtitle-Setting",
+          "version": "1.0",
+          "description": "Backup-my-Subtitle-Setting",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup_my-subtitle-setting.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup_my-subtitle-setting.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-xstreamity-servers",
+          "version": "1.0",
+          "description": "Backup-my-xstreamity-servers",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-xstreamity-servers.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-xstreamity-servers.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-sittings-xtraevent",
+          "version": "1.0",
+          "description": "Backup-sittings-xtraevent",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-sittings-xtraevent.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-sittings-xtraevent.sh -O - | /bin/sh"
+        },
+        {
+            
+          "name": "Restore-my-Channels",
+          "version": "1.0",
+          "description": "Restore-my-Channels",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/Restore-My-backup-shannels.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/Restore-My-backup-shannels.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-hotkey",
+          "version": "1.0",
+          "description": "Restore-hotkey",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-hotkey.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-hotkey.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-network",
+          "version": "1.0",
+          "description": "Restore-network",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-network.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-network.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-softcams",
+          "version": "1.0",
+          "description": "Restore-softcams",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-softcams.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-softcams.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-tuner",
+          "version": "1.0",
+          "description": "Restore-tuner",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-tuner.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-tuner.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-bouquetmakerxtream",
+          "version": "1.0",
+          "description": "Restore-my-bouquetmakerxtream",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-bouquetmakerxtream.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-bouquetmakerxtream.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-ip2sat-server",
+          "version": "1.0",
+          "description": "Restore-my-ip2sat-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-ip2sat-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-ip2sat-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-ipaudio-server",
+          "version": "1.0",
+          "description": "Restore-my-ipaudio-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-ipaudio-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-ipaudio-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-ipaudiopro-server",
+          "version": "1.0",
+          "description": "Restore-my-ipaudiopro-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-ipaudiopro-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-ipaudiopro-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-jediplaylists",
+          "version": "1.0",
+          "description": "Restore-my-jediplaylists",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-jediplaylists.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-jediplaylists.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-multistalkerpro",
+          "version": "1.0",
+          "description": "Restore-my-multistalkerpro",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-multistalkerpro.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-multistalkerpro.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-My-Subtitle-Setting",
+          "version": "1.0",
+          "description": "Restore-My-Subtitle-Setting",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/Restore_my-subtitle-setting.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/Restore_my-subtitle-setting.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-my-xstreamity-servers",
+          "version": "1.0",
+          "description": "Restore-my-xstreamity-servers",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-my-xstreamity-servers.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-my-xstreamity-servers.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Restore-sittings-xtraevent",
+          "version": "1.0",
+          "description": "Restore-sittings-xtraevent",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/restore-sittings-xtraevent.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/restore-sittings-xtraevent.sh -O - | /bin/sh"
+      },
+        {
                    
                         "name": "Fox-Anis-ahmad yahia-Quran",
                         "description": "صوتيات شاملة فوكس- انيس - احمد يحيى - اذاعة القران الكريم",
@@ -2011,8 +2228,7 @@
                         "description": "بورتال بلجن xstreamity مع صلاحيىة الانتهاء",
                         "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/portals/cord_cutter_portal.sh",
                         "image": ""
-                    },
-                    {
+                 
                     },
                     {
                         "name": "fastopen_portal",
@@ -2052,97 +2268,63 @@
                 "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ncam-IPK-DB.sh",
                 "image": ""
             },
-            {
-                "name": "OSCam 11964-VU",
-                "description": "محاكي اوسكام",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/OSCam%2011964-VU",
-                "image": ""
-            },
-            {
-                "name": "حفظ اشتراكات الشيرنج",
-                "description": "أخذ نسخة احتياطية من ملفات OScam و NCam و CCcam وحفظها في مجلد آمن بالهارد أو الـ USB",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/backup_cams.sh",
-                "image": ""
-            },
-            {
-                "name": "أخذ نسخة احتياطية للقنوات",
-                "description": "سكربت حفظ وباك اب لقائمة القنوات والمفضلات لديك",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/backup_channels.sh",
-                "image": ""
-            },
-            {
-                "name": "تنظيف ملفات الكراش Crash",
-                "description": "سكربت حذف ملفات الكراش واللوغ المؤقتة لتوفير الذاكرة",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/clean_crash.sh",
-                "image": ""
-            },
-            {
-                "name": "تنظيف مخلفات IPTV (Clear IPTV Cache)",
-                "description": "حذف الملفات المؤقتة الناتجة عن مشاهدة أفلام ومسلسلات البث المباشر لزيادة المساحة",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/clean_iptv_cache.sh",
-                "image": ""
-            },
-            {
-                "name": "تنظيف وتسريع الرام RAM",
-                "description": "سكربت تفريغ ذاكرة الرام المؤقتة وتسريع استجابة الرسيفر",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/clean_ram.sh",
-                "image": ""
-            },
-            {
-                "name": "enigma2-plugin-softcams-ncam-mips",
-                "description": "محاكي اوسكام ايمو",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-ncam-mips_V10.0-r0_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "Oscam Emu Levi45 v11965",
-                "description": "محاكي أوسكام إيمو محدث بآخر الشفرات وكسر التشفير",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscam-emu-levi45_11965-803_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "Oscam Emu r802 v11878",
-                "description": "محاكي أوسكام إيمو مستقر وسريع في كسر التشفير",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscam_11878-emu-r802_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "Oscam Emu r803 v11886",
-                "description": "محاكي أوسكام إيمو محدث لفتح القنوات الفضائية",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscam_11886-emu-r803_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "Oscam ICam v11725",
-                "description": "محاكي أوسكام آيكام لتشغيل باقات وقنوات ICam",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-oscamicam_11725-V9-Kitte888-V23Rev_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "Oscam All Images r798 (ARM+MIPS)",
-                "description": "محاكي أوسكام الشامل لجميع الصور ومعالجات ARM و MIPS",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-softcams-oscam-all-images_11.715-emu-r798-arm%2Bmips_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "Oscam All Images r801 (ARM+MIPS)",
-                "description": "أحدث إصدار من أوسكام الشامل المتوافق مع كافة الصور",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-softcams-oscam-all-images_11791-emu-801-arm%2Bmips_all.ipk",
-                "image": ""
-            },
-            {
-                "name": "إصلاح تجمد وانقطاع السيسكام",
-                "description": "ينظف الذاكرة العشوائية من الشفرات القديمة، ويضيف خيارات الثبات لملف الإعدادات، ثم يعيد تشغيل الايمو لتثبيت البث",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/fix_cccam_freeze.sh",
-                "image": ""
-            },
-            {
-                "name": "إصلاح وإعادة تشغيل الشبكة",
-                "description": "سكربت حل مشاكل الاتصال بالإنترنت وإعادة ضبط الشبكة",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/fix_network.sh",
-                "image": ""
-            },
-            {
+        {
+          "name": "Backup-hotkey",
+          "version": "1.0",
+          "description": "Backup-hotkey",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-hotkey.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-hotkey.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-network",
+          "version": "1.0",
+          "description": "Backup-network",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-network.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-network.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-softcams",
+          "version": "1.0",
+          "description": "Backup-softcams",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-softcams.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-softcams.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-tuner",
+          "version": "1.0",
+          "description": "Backup-tuner",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-tuner.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-tuner.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-bouquetmakerxtream",
+          "version": "1.0",
+          "description": "Backup-my-bouquetmakerxtream",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-bouquetmakerxtream.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-bouquetmakerxtream.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-ip2sat-server",
+          "version": "1.0",
+          "description": "Backup-my-ip2sat-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ip2sat-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ip2sat-server.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Backup-my-ipaudio-server",
+          "version": "1.0",
+          "description": "Backup-my-ipaudio-server",
+          "url": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ipaudio-server.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/script/backup-my-ipaudio-server.sh -O - | /bin/sh"
+         },
+        {
                 "name": "فرمتة الفلاشة إلى ext3",
                 "description": "ext3 تهيئة الفلاشة بنظام ملفات",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/format_ext3.sh",
