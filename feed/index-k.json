@@ -22,7 +22,28 @@
                 "file": "https://raw.githubusercontent.com/tarek1902/QuranKareem/refs/heads/main/myinstaller.sh",
                 "image": ""
 				
-				}, 
+				},
+            {
+                 "name": "REMOT-CONTROL-ghassan",
+                "description": "تحكم كامل من خلال الموبايل",
+                "file": "https://raw.githubusercontent.com/tarek1902/REMOT-CONTROL-ghassan/refs/heads/main/IPK-DB.sh ",
+                "image": ""
+
+            },
+            {
+                 "name": "online4tech-web-control",
+                "description": "تحكم كامل من خلال الموبايل",
+                "file": "https://raw.githubusercontent.com/tarek1902/online4tech-web-control/refs/heads/main/IPK-DB.sh ",
+                "image": ""
+
+            },
+            {
+                 "name": "web-control-furylink",
+                "description": "تحكم كامل من خلال الموبايل",
+                "file": "https://raw.githubusercontent.com/tarek1902/web-control-furylink/refs/heads/main/IPK-DB.sh ",
+                "image": ""
+
+            }, 
             {
 
                 "name": "radio-all-arbic-country",
@@ -31,20 +52,69 @@
                 "image": ""				
             },
             {
+                "name": "IPAudioPRO-V2.5",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPRO-V2.5/refs/heads/main/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+
                 "name": "IPAudioPro-v2.0",
                 "description": "بلجن الصوتيات المميز",
                 "file": "https://raw.githubusercontent.com/tarek1902/IPAudioPro/refs/heads/main/IPAudioPro-v2.0.sh",
                 "image": ""
            
+            
+           },
+            {
+                "name": "audioshift",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://xfayez95.github.io/audioshift/installer.sh",
+                "image": ""
+            
             },
             {
 
-                "name": "Akwam",
-                "description": "بلجن اكوام خاص بالبنل",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/Akwam.zip",
+                "name": "UltraAudio",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/tarek1902/UltraAudio/refs/heads/main/install.sh",
                 "image": ""
-            }, 
+            
+            },
             {
+                "name": "audioshift-tarek",
+                "description": "صوتيات متطابقه مع المصدر",
+                "file": "https://raw.githubusercontent.com/tarek1902/audioshift/refs/heads/main/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+
+
+
+                "name": "Akwam",
+                "description": "بلجن اكوام افلام",
+                "file": "https://raw.githubusercontent.com/tarek1902/akwam-arabsed-kansa/refs/heads/main/akwam-absed-kansa.sh",
+                "image": ""
+            },
+            {
+                "name": "epg-pro-mizouh",
+                "description": "دليل قنوات ميزو",
+                "file": "https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/main/installer.sh",
+                "image": ""
+            
+             },
+            {
+                "name": "THAMER-EPGE-ASHRY",
+                "description": "دليل اكتروني مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh",
+                "image": ""
+            
+            },
+            {
+
+
                 "name": "BootLogoSwappe",
                 "description": "صنع ملف بوت لوجو",
                 "file": "https://raw.githubusercontent.com/tarek1902/BootLogoSwappe/refs/heads/main/boot-logo.sh",
@@ -99,9 +169,18 @@
                 "description": "بلجن مميز للاغاني",
                 "file": "https://raw.githubusercontent.com/popking159/myhits/refs/heads/main/myinstaller.sh",
                 "image": ""
-           
-             },
+        
+           },
             {
+                "name": "SkyBlueMusic",
+                "description": "اكبر مكتبه اغاني مميزه",
+                "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/SkyBlueMusic/tar-gizp.sh",
+                "image": ""
+           
+            },
+            {
+
+
                 "name": "e2player-mohamed-os",
                 "description": "مشاهده افلام",
                 "file": "https://raw.githubusercontent.com/MOHAMED19OS/e2iplayer/refs/heads/python3/e2iplayer_install.sh",
@@ -116,6 +195,14 @@
             
             },
             {
+                "name": "TARGMLI",
+                "description": "ترجمه فوريه روعه",
+                "file": "https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/tarjimli/installer.sh",
+                "image": ""
+            
+            },
+            {
+
                  "name": "AdenChManager",
                 "description": "بلجن مميز",
                 "file": "https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AdenChManager/IPK-DB.sh",
@@ -133,12 +220,6 @@
                 "name": "IPAudioPlus",
                 "description": "تشغيل ملفات M3U وملفات اخرى",
                 "file": "https://raw.githubusercontent.com/tarekzoka/IPAudioPlus/refs/heads/main/installer.sh",
-                "image": ""
-            },
-            {
-                "name": "Arabic Savior",
-                "description": "إصلاح وعرض اللغة العربية بشكل سليم في القوائم والترجمات",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/ArabicSavior.zip",
                 "image": ""
 			
             },
@@ -186,22 +267,671 @@
             {
                 "name": "Ciefp Plugins",
                 "description": "لوحة إضافات Ciefp",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/Ciefp%20Plugins.sh",
+                "file": "https://raw.githubusercontent.com/ciefp/CiefpPlugins/main/installer.sh",
                 "image": ""
             },
             {
                 "name": "CiefpChannelManager",
                 "description": "مدير القنوات",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/CiefpChannelManager.sh",
+                "file": "https://raw.githubusercontent.com/ciefp/CiefpChannelManager/main/installer.sh",
                 "image": ""
             },
             {
                 "name": "CiefpE2editor",
                 "description": "محرر قنوات دون الحاجة للكمبيوتر",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/CiefpE2editor.sh",
+                "file": "https://raw.githubusercontent.com/ciefp/Ciefpe2editor/main/installer.sh",
                 "image": ""
             },
-            {
+        {
+          "name": "horoscope",
+          "version": "1.0",
+          "description": "horoscope",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/horoscope/refs/heads/main/horoscope.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/horoscope/refs/heads/main/horoscope.sh -O - | /bin/sh"
+        },
+        {
+          "name": "HolidayCountdown",
+          "version": "1.0",
+          "description": "HolidayCountdown",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/HolidayCountdown/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/HolidayCountdown/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ImagesDownloader - Mod Emil Nabil",
+          "version": "1.0",
+          "description": "ImagesDownloader - Mod Emil Nabil",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/ImagesDownloader/ImagesDownloader.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/ImagesDownloader/ImagesDownloader.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Internet-SpeedTest",
+          "version": "1.0",
+          "description": "Internet-SpeedTest",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/internet-speedtest.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/internet-speedtest.sh -O - | /bin/sh"
+        },
+        {
+          "name": "IP_Checker",
+          "version": "1.0",
+          "description": "IP_Checker",
+          "url": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/IP_Checker.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/IP_Checker.sh -O - | /bin/sh"
+        },
+        {
+          "name": "KeyAdder",
+          "version": "1.0",
+          "description": "KeyAdder",
+          "url": "wget https://raw.githubusercontent.com/fairbird/KeyAdder/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/fairbird/KeyAdder/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "LiveFeed",
+          "version": "1.0",
+          "description": "LiveFeed",
+          "url": "wget https://live-feed.net/enigma2/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://live-feed.net/enigma2/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "levi45-freeserver",
+          "version": "1.0",
+          "description": "levi45-freeserver",
+          "url": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-freeserver/levi45-freeserver.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-freeserver/levi45-freeserver.sh -O - | /bin/sh"
+        },
+        {
+          "name": "levi45-free-iptv",
+          "version": "1.0",
+          "description": "levi45-free-iptv",
+          "url": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-free-iptv/levi45-freeiptv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/plugins/refs/heads/main/levi45-free-iptv/levi45-freeiptv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "levi45-settings",
+          "version": "1.0",
+          "description": "levi45-settings",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/levi45-settings/levi45-settings.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/levi45-settings/levi45-settings.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Mawaqit",
+          "version": "1.0",
+          "description": "Mawaqit",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/Mawaqit/Mawaqit.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/Mawaqit/Mawaqit.sh -O - | /bin/sh"
+        },
+        {
+          "name": "MenuSort",
+          "version": "1.0",
+          "description": "MenuSort",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/menusort.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/menusort.sh -O - | /bin/sh"
+        },
+        {
+          "name": "MmPicons",
+          "version": "1.0",
+          "description": "MmPicons",
+          "url": "wget https://raw.githubusercontent.com/Belfagor2005/mmPicons/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Belfagor2005/mmPicons/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "MyCam-Plugin",
+          "version": "1.0",
+          "description": "MyCam-Plugin",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/mycam/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/mycam/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "MultiCamAdder_by-Emil",
+          "version": "1.0",
+          "description": "MultiCamAdder_by-Emil",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiCamAdder/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiCamAdder/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Multi-Iptv-Adder_by-Emil",
+          "version": "1.0",
+          "description": "Multi-Iptv-Adder_by-Emil",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiIptvAdder/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/MultiIptvAdder/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "my translator_by Ismail elkhooly",
+          "version": "1.0",
+          "description": "my translator_by Ismail elkhooly",
+          "url": "wget https://raw.githubusercontent.com/islam-2412/mytrans/main/fury/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/islam-2412/mytrans/main/fury/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Net Usage Pro",
+          "version": "1.0",
+          "description": "Net Usage Pro",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/netusagepro/netusagepro.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/netusagepro/netusagepro.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NewVirtualkeyBoard",
+          "version": "1.0",
+          "description": "NewVirtualkeyBoard",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/NewVirtualKeyBoard/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/NewVirtualKeyBoard/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NumberZapExt",
+          "version": "1.0",
+          "description": "NumberZapExt",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/NumberZapExt/NumberZapExt.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/NumberZapExt/NumberZapExt.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ONEupdater",
+          "version": "1.0",
+          "description": "ONEupdater",
+          "url": "wget https://raw.githubusercontent.com/Sat-Club/ONEupdaterE2/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Sat-Club/ONEupdaterE2/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Oaweather by iet5",
+          "version": "1.0",
+          "description": "Oaweather by iet5",
+          "url": "wget https://raw.githubusercontent.com/Saiedf/OAWeatheriet5/main/installer_oaweatheriet5_auto.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Saiedf/OAWeatheriet5/main/installer_oaweatheriet5_auto.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Ozeta-Skins-Setup",
+          "version": "1.0",
+          "description": "Ozeta-Skins-Setup",
+          "url": "wget https://raw.githubusercontent.com/emil237/skins-enigma2/main/PLUGIN_Skin-ozeta.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/skins-enigma2/main/PLUGIN_Skin-ozeta.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PiconMaker",
+          "version": "1.0",
+          "description": "PiconMaker",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/piconmaker/piconmaker.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/piconmaker/piconmaker.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PiconsRename",
+          "version": "1.0",
+          "description": "PiconsRename",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PiconsRename/PiconsRename.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PiconsRename/PiconsRename.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PluginBrowser-Grid_All-Py3  ( OpenBH-Vix-Pli )",
+          "version": "1.0",
+          "description": "PluginBrowser-Grid_All-Py3  ( OpenBH-Vix-Pli )",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PluginBrowser-Grid-V2_All-Py3  ( OpenBH-Vix-Pli )",
+          "version": "1.0",
+          "description": "PluginBrowser-Grid-V2_All-Py3  ( OpenBH-Vix-Pli )",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-v2.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-v2.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PluginBrowser-Grid-Pli_8.3",
+          "version": "1.0",
+          "description": "PluginBrowser-Grid-Pli_8.3",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-pli_8.3.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/PluginBrowser-Grid/pluginbrowser-grid-pli_8.3.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PluginMover",
+          "version": "1.0",
+          "description": "PluginMover",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/pluginmover/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/pluginmover/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "PluginSkinMover",
+          "version": "1.0",
+          "description": "PluginSkinMover",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/pluginskinmover/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/pluginskinmover/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "QuadPip",
+          "version": "1.0",
+          "description": "QuadPip",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/QuadPip/QuadPip.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/QuadPip/QuadPip.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Quran-karem",
+          "version": "1.0",
+          "description": "Quran-karem",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/quran/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/quran/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Quran-karem_v2.2",
+          "version": "1.0",
+          "description": "Quran-karem_v2.2",
+          "url": "wget https://raw.githubusercontent.com/emil237/quran/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/quran/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "QuickSignal - iet5",
+          "version": "1.0",
+          "description": "QuickSignal - iet5",
+          "url": "wget https://raw.githubusercontent.com/Saiedf/QuickSignalIet5/main/installer_quicksignaliet5_auto.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Saiedf/QuickSignalIet5/main/installer_quicksignaliet5_auto.sh -O - | /bin/sh"
+        },
+        {
+          "name": "RaedQuickSignal",
+          "version": "1.0",
+          "description": "RaedQuickSignal",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/RaedQuickSignal/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/RaedQuickSignal/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SatelliWebLiveFeeds_py3.12",
+          "version": "1.0",
+          "description": "SatelliWebLiveFeeds_py3.12",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.12.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.12.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SatelliWebLiveFeeds_py3.13",
+          "version": "1.0",
+          "description": "SatelliWebLiveFeeds_py3.13",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.13.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/satelliweblivefeeds/satelliweblivefeeds-py3.13.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ScreenNames",
+          "version": "1.0",
+          "description": "ScreenNames",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screennames/screennames.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screennames/screennames.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Screen-Recorder",
+          "version": "1.0",
+          "description": "Screen-Recorder",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screenrecorder/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/screenrecorder/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ScSearch",
+          "version": "1.0",
+          "description": "ScSearch",
+          "url": "wget https://raw.githubusercontent.com/OwnerPlugins/scsearch/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/OwnerPlugins/scsearch/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ServerColoring",
+          "version": "1.0",
+          "description": "ServerColoring",
+          "url": "wget https://github.com/islam-2412/ServerColoring/raw/refs/heads/main/fury/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/islam-2412/ServerColoring/raw/refs/heads/main/fury/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ServiceScanUpdates",
+          "version": "1.0",
+          "description": "ServiceScanUpdates",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/servicescanupdates/servicescanupdates.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/servicescanupdates/servicescanupdates.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ServiceScanUpdates - iet5",
+          "version": "1.0",
+          "description": "ServiceScanUpdates - iet5",
+          "url": "wget https://raw.githubusercontent.com/Saiedf/ServiceScanUpdatesIet5/main/installer_servicescanupdatesiet5_auto.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Saiedf/ServiceScanUpdatesIet5/main/installer_servicescanupdatesiet5_auto.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SetPicon - modded by Emil",
+          "version": "1.0",
+          "description": "SetPicon - modded by Emil",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/setpicon/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/setpicon/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "scriptexecuter",
+          "version": "1.0",
+          "description": "scriptexecuter",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/scriptexecuter/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/scriptexecuter/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "showclock",
+          "version": "1.0",
+          "description": "showclock",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/showclock/showclock.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/showclock/showclock.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Sherlockmod",
+          "version": "1.0",
+          "description": "Sherlockmod",
+          "url": "wget https://raw.githubusercontent.com/emil237/sherlockmod/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/sherlockmod/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SilentRunner",
+          "version": "1.0",
+          "description": "SilentRunner",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SilentRunner/SilentRunner.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SilentRunner/SilentRunner.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SimplySports",
+          "version": "1.0",
+          "description": "SimplySports",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SimplySports/SimplySports.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SimplySports/SimplySports.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SuperBackupImages_by Emil Nabil",
+          "version": "1.0",
+          "description": "SuperBackupImages_by Emil Nabil",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SuperBackupImages/SuperBackupImages.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SuperBackupImages/SuperBackupImages.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Simple-Zoom-Panel",
+          "version": "1.0",
+          "description": "Simple-Zoom-Panel",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/simple-zoom-panel/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/simple-zoom-panel/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Spinner-Selector-All-Pythin",
+          "version": "1.0",
+          "description": "Spinner-Selector-All-Pythin",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SpinnerSelector/spinner-selector.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SpinnerSelector/spinner-selector.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SubsSupport_1.5.8-r9",
+          "version": "1.0",
+          "description": "SubsSupport_1.5.8-r9",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/SubsSupport/installer1.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/SubsSupport/installer1.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SubsSupport_by-m.nasr",
+          "version": "1.0",
+          "description": "SubsSupport_by-m.nasr",
+          "url": "wget https://github.com/popking159/ssupport/raw/main/subssupport-install.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/popking159/ssupport/raw/main/subssupport-install.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SubsSupport_2.1",
+          "version": "1.0",
+          "description": "SubsSupport_2.1",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/SubsSupport/subssupport_2.1.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/SubsSupport/subssupport_2.1.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SubsSupportPro",
+          "version": "1.0",
+          "description": "SubsSupportPro",
+          "url": "wget https://github.com/popking159/SubsSupportPro/raw/main/subssupportpro-install.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/popking159/SubsSupportPro/raw/main/subssupportpro-install.sh -O - | /bin/sh"
+        },
+        {
+          "name": "TMBD",
+          "version": "1.0",
+          "description": "TMBD",
+          "url": "wget https://raw.githubusercontent.com/biko-73/TMBD/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/biko-73/TMBD/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Tmdb",
+          "version": "1.0",
+          "description": "Tmdb",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/tmdb.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/tmdb.sh -O - | /bin/sh"
+        },
+        {
+          "name": "TheWeather-iet5",
+          "version": "1.0",
+          "description": "TheWeather-iet5",
+          "url": "wget https://raw.githubusercontent.com/Saiedf/TheWeatherIet5/main/installer_theweatheriet5_auto.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Saiedf/TheWeatherIet5/main/installer_theweatheriet5_auto.sh -O - | /bin/sh"
+        },
+        {
+          "name": "TvManager",
+          "version": "1.0",
+          "description": "TvManager",
+          "url": "wget https://raw.githubusercontent.com/Belfagor2005/tvManager/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Belfagor2005/tvManager/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "TvSettings",
+          "version": "1.0",
+          "description": "TvSettings",
+          "url": "wget https://raw.githubusercontent.com/Belfagor2005/tvSettings/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Belfagor2005/tvSettings/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "uninstaller-Plugins",
+          "version": "1.0",
+          "description": "uninstaller-Plugins",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/unstaller-plugins/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/unstaller-plugins/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Wireguard-Vpn",
+          "version": "1.0",
+          "description": "Wireguard-Vpn",
+          "url": "wget https://github.com/m4dhouse/Wireguard-Vpn/raw/refs/heads/python-3.13/WireGuard.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/m4dhouse/Wireguard-Vpn/raw/refs/heads/python-3.13/WireGuard.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Wifi-Manager",
+          "version": "1.0",
+          "description": "Wifi-Manager",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/wifimanager/wifimanager.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/wifimanager/wifimanager.sh -O - | /bin/sh"
+        },
+        {
+          "name": "WeatherMsn",
+          "version": "1.0",
+          "description": "WeatherMsn",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/weathermsn/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/weathermsn/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "WeatherPlugin",
+          "version": "1.0",
+          "description": "WeatherPlugin",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/weatherplugin/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/weatherplugin/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "WeatherPlugin-Icons",
+          "version": "1.0",
+          "description": "WeatherPlugin-Icons",
+          "url": "wget http://dreambox4u.com/emilnabil237/plugins/weatherplugin-icons/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget http://dreambox4u.com/emilnabil237/plugins/weatherplugin-icons/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "WorldCam",
+          "version": "1.0",
+          "description": "WorldCam",
+          "url": "wget https://raw.githubusercontent.com/Belfagor2005/WorldCam/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Belfagor2005/WorldCam/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "XmlUpdate by iet5",
+          "version": "1.0",
+          "description": "XmlUpdate by iet5",
+          "url": "wget https://raw.githubusercontent.com/Saiedf/XMLUpdateByIet5/main/installer_xmlupdatebyiet5_auto.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/Saiedf/XMLUpdateByIet5/main/installer_xmlupdatebyiet5_auto.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_3.3",
+          "version": "1.0",
+          "description": "xtraevent_3.3",
+          "url": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraevent_3.3.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraevent_3.3.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_4.2",
+          "version": "1.0",
+          "description": "xtraevent_4.2",
+          "url": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.2.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.2.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_4.5",
+          "version": "1.0",
+          "description": "xtraevent_4.5",
+          "url": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.5.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emil237/download-plugins/main/xtraEvent_4.5.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Xtraevent_4.6",
+          "version": "1.0",
+          "description": "Xtraevent_4.6",
+          "url": "wget https://github.com/emil237/download-plugins/raw/main/Xtraevent-v4.6.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emil237/download-plugins/raw/main/Xtraevent-v4.6.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_6.798",
+          "version": "1.0",
+          "description": "xtraevent_6.798",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent_6.798.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent_6.798.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_6.805",
+          "version": "1.0",
+          "description": "xtraevent_6.805",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.805.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.805.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_6.820_All-Python",
+          "version": "1.0",
+          "description": "xtraevent_6.820_All-Python",
+          "url": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.820.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://dreambox4u.com/emilnabil237/plugins/xtraevent/xtraevent-6.820.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_6.840_PY3",
+          "version": "1.0",
+          "description": "xtraevent_6.840_PY3",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent/xtraevent-6.840.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent/xtraevent-6.840.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_6.890_All-Python",
+          "version": "1.0",
+          "description": "xtraevent_6.890_All-Python",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent-6.890.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/xtraevent-6.890.sh -O - | /bin/sh"
+        },
+        {
+          "name": "xtraevent_by-m.nasr",
+          "version": "1.0",
+          "description": "xtraevent_by-m.nasr",
+          "url": "wget https://github.com/popking159/xtraeventplugin/raw/main/xtraevent-install.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/popking159/xtraeventplugin/raw/main/xtraevent-install.sh -O - | /bin/sh"
+        },
+        {
+          "name": "YoureWatching",
+          "version": "1.0",
+          "description": "YoureWatching",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/YoureWatching/YoureWatching.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/YoureWatching/YoureWatching.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Zip2Pkg-Converter",
+          "version": "1.0",
+          "description": "Zip2Pkg-Converter",
+          "url": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/Zip2Pkg/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/Zip2Pkg/installer.sh -O - | /bin/sh"
+        },
+        {
+
                 "name": "CiefpOscamEditor",
                 "description": "محرر برنامج Ciefp Oscam",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/CiefpOscamEditor.sh",
@@ -994,15 +1724,15 @@
                 "name": "OSCAM-NCAM",
                 "items": [                   
             {
-                "name": "enigma2-plugin-softcams-ncam-mips",
+                "name": "OSCAM-LAST",
                 "description": "محاكي اوسكام ايمو",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/enigma2-plugin-softcams-ncam-mips_V10.0-r0_all.ipk",
+                "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ipk-deb.sh",
                 "image": ""
             },
             {
-                "name": "تثبيت محاكي Ncam v15.8",
+                "name": "تثبيت محاكي Ncam v16.2",
                 "description": "سكربت تثبيت وتحديث أحدث إصدار من محاكي الشفرات Ncam",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/Ncam%20v15.8.sh",
+                "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ncam-IPK-DB.sh",
                 "image": ""
             },
             {
@@ -1103,6 +1833,13 @@
            
             },
             {
+                "name": "Arian7s-panel",
+                "description": "بانل ممتاز",
+                "file": "https://raw.githubusercontent.com/Arian7s/AddonsDownloader/refs/heads/main/installer.sh",
+                "image": ""
+            
+            },
+            {
 
                         "name": "EnigmaPlay-Repo",
                         "description": "panel-بانل ممتاز شامل",
@@ -1151,6 +1888,15 @@
            
             },
             {
+                 "name": "THAMER-PANEL",
+                "description": " إضافات ثامر المميزه بلجن مميز",
+                "file": "https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh",
+                "image": ""
+
+            }, 
+            {
+
+
                 "name": "satvenuspanel",
                 "description": "بانل مميز",
                 "file": "https://dreambox4u.com/emilnabil237/plugins/satvenuspanel/installer.sh",
@@ -1301,9 +2047,9 @@
                 ]
             },
             {
-                "name": "تثبيت محاكي Ncam v15.8",
+                "name": "تثبيت محاكي Ncam v16.2",
                 "description": "سكربت تثبيت وتحديث أحدث إصدار من محاكي الشفرات Ncam",
-                "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/Ncam%20v15.8.sh",
+                "file": "https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main/ncam-IPK-DB.sh",
                 "image": ""
             },
             {
@@ -2303,7 +3049,631 @@
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/channels/channels_backup%20by%20tarekalashry-ag.zip",
                 "image": ""
             },
-            {
+        {
+          "name": "[Other] Modded By Emil Nabil",
+          "version": "1.0",
+          "description": "Modded By Emil Nabil",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-emil-nabil/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-emil-nabil/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Ahmed-Mosaad Modded",
+          "version": "1.0",
+          "description": "Ahmed-Mosaad Modded",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/Channel-Omar2025/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/Channel-Omar2025/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Ahmed Romeh",
+          "version": "1.0",
+          "description": "Ahmed Romeh",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-romeh/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-romeh/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Hazem-Wahba",
+          "version": "1.0",
+          "description": "Hazem-Wahba",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-hazem-wahba/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-hazem-wahba/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Khaled Ali",
+          "version": "1.0",
+          "description": "Khaled Ali",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-khaled/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-khaled/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Mohamed Goda",
+          "version": "1.0",
+          "description": "Mohamed Goda",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-mohamed-goda/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-mohamed-goda/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Mohamed-Nasr",
+          "version": "1.0",
+          "description": "Mohamed-Nasr",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-mnasr/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-mnasr/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Sayed Refaey",
+          "version": "1.0",
+          "description": "Sayed Refaey",
+          "url": "wget -q \"--no-check-certificate\" https://github.com/emilnabil/channels-sayed-refaey/raw/refs/heads/main/sayed-refaey.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://github.com/emilnabil/channels-sayed-refaey/raw/refs/heads/main/sayed-refaey.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Tarek Ashry",
+          "version": "1.0",
+          "description": "Tarek Ashry",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-tarek-ashry/main/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/channel-tarek-ashry/main/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Elsafty-Tv-Radio-Steaming",
+          "version": "1.0",
+          "description": "Elsafty-Tv-Radio-Steaming",
+          "url": "wget -q \"--no-check-certificate\" https://dreambox4u.com/emilnabil237/settings/elsafty/installer.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://dreambox4u.com/emilnabil237/settings/elsafty/installer.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Tuner_Backup_By-Emil-Nabil",
+          "version": "1.0",
+          "description": "Tuner_Backup_By-Emil-Nabil",
+          "url": "wget -q \"--no-check-certificate\" https://github.com/emilnabil/download-plugins/raw/refs/heads/main/restore-tuner-emil.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://github.com/emilnabil/download-plugins/raw/refs/heads/main/restore-tuner-emil.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Other] Tuner_Backup_By-M-Goda",
+          "version": "1.0",
+          "description": "Tuner_Backup_By-M-Goda",
+          "url": "wget -q \"--no-check-certificate\" https://github.com/emilnabil/download-plugins/raw/refs/heads/main/restore-tuner-goda.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://github.com/emilnabil/download-plugins/raw/refs/heads/main/restore-tuner-goda.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] ciefp-channels-e2-75e-34w",
+          "version": "1.0",
+          "description": "ciefp-channels-e2-75e-34w",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/main/ciefp-channels-e2/ciefp-channels-e2-75e-34w.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/main/ciefp-channels-e2/ciefp-channels-e2-75e-34w.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 1sat-19E",
+          "version": "1.0",
+          "description": "1sat-19E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-1sat-19E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-1sat-19E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 2satA-19E-13E",
+          "version": "1.0",
+          "description": "2satA-19E-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-2satA-19E-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-2satA-19E-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 2satB-19E-16E",
+          "version": "1.0",
+          "description": "2satB-19E-16E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-2satB-19E-16E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-2satB-19E-16E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 3satA-9E-10E-13E",
+          "version": "1.0",
+          "description": "3satA-9E-10E-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-3satA-9E-10E-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-3satA-9E-10E-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 3satB-19E-16E-13E",
+          "version": "1.0",
+          "description": "3satB-19E-16E-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-3satB-19E-16E-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-3satB-19E-16E-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 4satA-28E-19E-13E-30W",
+          "version": "1.0",
+          "description": "4satA-28E-19E-13E-30W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-4satA-28E-19E-13E-30W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-4satA-28E-19E-13E-30W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 4satB-19E-16E-13E-0.8W",
+          "version": "1.0",
+          "description": "4satB-19E-16E-13E-0.8W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-4satB-19E-16E-13E-0.8W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-4satB-19E-16E-13E-0.8W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 5sat-19E-16E-13E-1.9E-0.8W",
+          "version": "1.0",
+          "description": "5sat-19E-16E-13E-1.9E-0.8W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-5sat-19E-16E-13E-1.9E-0.8W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-5sat-19E-16E-13E-1.9E-0.8W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 6sat-23E-19E-16E-13E-1.9E-0.8W",
+          "version": "1.0",
+          "description": "6sat-23E-19E-16E-13E-1.9E-0.8W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-6sat-23E-19E-16E-13E-1.9E-0.8W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-6sat-23E-19E-16E-13E-1.9E-0.8W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 7sat-23E-19E-16E-13E-4.8E-1.9E-0.8W",
+          "version": "1.0",
+          "description": "7sat-23E-19E-16E-13E-4.8E-1.9E-0.8W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-7sat-23E-19E-16E-13E-4.8E-1.9E-0.8W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-7sat-23E-19E-16E-13E-4.8E-1.9E-0.8W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 8sat-28E-23E-19E-16E-13E-4.8E-1.9E-0.8W",
+          "version": "1.0",
+          "description": "8sat-28E-23E-19E-16E-13E-4.8E-1.9E-0.8W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-8sat-28E-23E-19E-16E-13E-4.8E-1.9E-0.8W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-8sat-28E-23E-19E-16E-13E-4.8E-1.9E-0.8W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 9sat-28E-23E-19E-16E-13E-9E-1.9E-0.8W-5W",
+          "version": "1.0",
+          "description": "9sat-28E-23E-19E-16E-13E-9E-1.9E-0.8W-5W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-9sat-28E-23E-19E-16E-13E-9E-1.9E-0.8W-5W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-9sat-28E-23E-19E-16E-13E-9E-1.9E-0.8W-5W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 10sat-39E-28E-23E-19E-16E-13E-9E-4.8E-1.9E-0.8W",
+          "version": "1.0",
+          "description": "10sat-39E-28E-23E-19E-16E-13E-9E-4.8E-1.9E-0.8W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-10sat.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-10sat.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 13sat-42E-39E-28E-23E-19E-16E-13E-9E-7E-4.8E-1.9E-0.8w-5w",
+          "version": "1.0",
+          "description": "13sat-42E-39E-28E-23E-19E-16E-13E-9E-7E-4.8E-1.9E-0.8w-5w",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-13sat.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-13sat.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 16sat-42E-39E-28E-26E-23E-19E-16E-13E-10E-9E-7E-4.8E-1.9E-0.8w-4W-5w",
+          "version": "1.0",
+          "description": "16sat-42E-39E-28E-26E-23E-19E-16E-13E-10E-9E-7E-4.8E-1.9E-0.8w-4W-5w",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-16sat.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-16sat.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[Ciefp] 18sat-42E-39E-36E-33E-28E-26E-23E-19E-16E-13E-10E-9E-7E-4.8E-1.9E-0.8w-4w-5w",
+          "version": "1.0",
+          "description": "18sat-42E-39E-36E-33E-28E-26E-23E-19E-16E-13E-10E-9E-7E-4.8E-1.9E-0.8w-4w-5w",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-18sat.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/ciefp-channels-e2/ciefp-E2-18sat.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_0.8W-4.8E-13E",
+          "version": "1.0",
+          "description": "Morph883_0.8W-4.8E-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-4.8E-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-4.8E-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_0.8W-13E-19.2E-28.2E",
+          "version": "1.0",
+          "description": "Morph883_0.8W-13E-19.2E-28.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-13E-19.2E-28.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-13E-19.2E-28.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_0.8W-13E-19.2E",
+          "version": "1.0",
+          "description": "Morph883_0.8W-13E-19.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-13E-19.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-13E-19.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_0.8W-13E",
+          "version": "1.0",
+          "description": "Morph883_0.8W-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_0.8W-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_4.8E-13E-19.2E",
+          "version": "1.0",
+          "description": "Morph883_4.8E-13E-19.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_4.8E-13E-19.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_4.8E-13E-19.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_4.8E-13E",
+          "version": "1.0",
+          "description": "Morph883_4.8E-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_4.8E-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_4.8E-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_9E-13E-19.2E",
+          "version": "1.0",
+          "description": "Morph883_9E-13E-19.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_9E-13E-19.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_9E-13E-19.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_9E-13E",
+          "version": "1.0",
+          "description": "Morph883_9E-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_9E-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_9E-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-16E-19.2E",
+          "version": "1.0",
+          "description": "Morph883_13E-16E-19.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-16E-19.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-16E-19.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-16E",
+          "version": "1.0",
+          "description": "Morph883_13E-16E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-16E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-16E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-19.2E-23.5E-28.2E",
+          "version": "1.0",
+          "description": "Morph883_13E-19.2E-23.5E-28.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-23.5E-28.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-23.5E-28.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-19.2E-23.5E",
+          "version": "1.0",
+          "description": "Morph883_13E-19.2E-23.5E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-23.5E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-23.5E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-19.2E-28.2E",
+          "version": "1.0",
+          "description": "Morph883_13E-19.2E-28.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-28.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-28.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-19.2E-42E",
+          "version": "1.0",
+          "description": "Morph883_13E-19.2E-42E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-42E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E-42E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-19.2E",
+          "version": "1.0",
+          "description": "Morph883_13E-19.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-19.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-23.5E",
+          "version": "1.0",
+          "description": "Morph883_13E-23.5E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-23.5E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-23.5E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-28.2E",
+          "version": "1.0",
+          "description": "Morph883_13E-28.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-28.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-28.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E-42E",
+          "version": "1.0",
+          "description": "Morph883_13E-42E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-42E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E-42E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_13E",
+          "version": "1.0",
+          "description": "Morph883_13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_30W-13E-19.2E",
+          "version": "1.0",
+          "description": "Morph883_30W-13E-19.2E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_30W-13E-19.2E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_30W-13E-19.2E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_30W-13E",
+          "version": "1.0",
+          "description": "Morph883_30W-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_30W-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_30W-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_Motor",
+          "version": "1.0",
+          "description": "Morph883_Motor",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_Motor.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_Motor.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[morph883] Morph883_Settings",
+          "version": "1.0",
+          "description": "Morph883_Settings",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_Settings.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/morpheus883-channels/E2_Morph883_Settings.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Dual-13-19E",
+          "version": "1.0",
+          "description": "Vhaninbal-Dual-13-19E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-13-19E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-13-19E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Dual-DTT-Campania",
+          "version": "1.0",
+          "description": "Vhaninbal-Dual-DTT-Campania",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Campania.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Campania.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Dual-DTT-Italia",
+          "version": "1.0",
+          "description": "Vhaninbal-Dual-DTT-Italia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Italia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Italia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Dual-DTT-Lazio",
+          "version": "1.0",
+          "description": "Vhaninbal-Dual-DTT-Lazio",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Lazio.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Lazio.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Dual-DTT-Lombardia",
+          "version": "1.0",
+          "description": "Vhaninbal-Dual-DTT-Lombardia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Lombardia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Lombardia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Dual-DTT-Piemonte",
+          "version": "1.0",
+          "description": "Vhaninbal-Dual-DTT-Piemonte",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Piemonte.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Dual-DTT-Piemonte.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-HotBird-13E",
+          "version": "1.0",
+          "description": "Vhaninbal-HotBird-13E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-13E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-13E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-HotBird-DTT-Campania",
+          "version": "1.0",
+          "description": "Vhaninbal-HotBird-DTT-Campania",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Campania.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Campania.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-HotBird-DTT-Italia",
+          "version": "1.0",
+          "description": "Vhaninbal-HotBird-DTT-Italia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Italia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Italia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-HotBird-DTT-Lazio",
+          "version": "1.0",
+          "description": "Vhaninbal-HotBird-DTT-Lazio",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Lazio.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Lazio.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-HotBird-DTT-Lombardia",
+          "version": "1.0",
+          "description": "Vhaninbal-HotBird-DTT-Lombardia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Lombardia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Lombardia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-HotBird-DTT-Piemonte",
+          "version": "1.0",
+          "description": "Vhaninbal-HotBird-DTT-Piemonte",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Piemonte.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-HotBird-DTT-Piemonte.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-70E-45W",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-70E-45W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-70E-45W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-70E-45W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Campania",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Campania",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Campania.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Campania.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Italia",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Italia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Italia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Italia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Lazio",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Lazio",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Lazio.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Lazio.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Lombardia",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Lombardia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Lombardia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Lombardia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Piemonte",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Piemonte",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Piemonte.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Piemonte.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Romagna",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Romagna",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Romagna.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Romagna.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Sardegna",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Sardegna",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Sardegna.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Sardegna.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Motor-DTT-Sicilia",
+          "version": "1.0",
+          "description": "Vhaninbal-Motor-DTT-Sicilia",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Sicilia.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Motor-DTT-Sicilia.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Quadri-9-13-16-19-23E",
+          "version": "1.0",
+          "description": "Vhaninbal-Quadri-9-13-16-19-23E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-9-13-16-19-23E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-9-13-16-19-23E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Quadri-13-19-5E-1W",
+          "version": "1.0",
+          "description": "Vhaninbal-Quadri-13-19-5E-1W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-13-19-5E-1W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-13-19-5E-1W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Quadri-13-19-9E-5W",
+          "version": "1.0",
+          "description": "Vhaninbal-Quadri-13-19-9E-5W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-13-19-9E-5W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-13-19-9E-5W.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Quadri-13-19-23-28E",
+          "version": "1.0",
+          "description": "Vhaninbal-Quadri-13-19-23-28E",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-13-19-23-28E.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Quadri-13-19-23-28E.sh -O - | /bin/sh"
+        },
+        {
+          "name": "[vaninbal] Vhaninbal-Trial-13-19E-5W",
+          "version": "1.0",
+          "description": "Vhaninbal-Trial-13-19E-5W",
+          "url": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Trial-13-19E-5W.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/vanenbal-channels/Vhannibal-Trial-13-19E-5W.sh -O - | /bin/sh"
+        },
+        {
                 "name": "ملف backup قنوات ومفضلات مرتب (MNASR)",
                 "description": "ملف قنوات محدث مرتب بعناية لجميع الأقمار والمفضلات العربية",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/channels/channels_backup_MNASR_20260527.tar.gz",
@@ -2346,8 +3716,80 @@
                 "description": "إصلاح وعرض اللغة العربية بشكل سليم في القوائم والترجمات",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/novaler/ArabicSavior-1.3.tar.gz",
                 "image": ""
-            },
-            {
+           },
+        {
+          "name": "Airnet-Fn",
+          "version": "1.0",
+          "description": "Airnet-Fn",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/airnet-fn.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/airnet-fn.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Beengo",
+          "version": "1.0",
+          "description": "Beengo",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/beengo.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/beengo.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ipaudioplus",
+          "version": "1.0",
+          "description": "ipaudioplus",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipaudioplus.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipaudioplus.sh -O - | /bin/sh"
+        },
+        {
+          "name": "ipsat",
+          "version": "1.0",
+          "description": "ipsat",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipsat.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/ipsat.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NovaCamPro",
+          "version": "1.0",
+          "description": "NovaCamPro",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novacampro.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novacampro.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NovalerTv",
+          "version": "1.0",
+          "description": "NovalerTv",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novalertv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novalertv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "NovaTv",
+          "version": "1.0",
+          "description": "NovaTv",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novatv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/novatv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "SupTv",
+          "version": "1.0",
+          "description": "SupTv",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/suptv.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/suptv.sh -O - | /bin/sh"
+        },
+        {
+          "name": "Total90",
+          "version": "1.0",
+          "description": "Total90",
+          "url": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/total90.sh -O - | /bin/sh",
+          "type": "sh",
+          "cmd": "wget https://github.com/emilnabil/download-plugins/raw/refs/heads/main/novaler/total90.sh -O - | /bin/sh"
+        },
+        {
                 "name": "KeyAdder",
                 "description": "اضافة وتحديث الشفرات",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/novaler/KeyAdder.tar.gz",
