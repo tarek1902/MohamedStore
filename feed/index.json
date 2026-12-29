@@ -1002,27 +1002,8 @@
                 "description": "ترجمة سريعة للقوائم والأحداث والمحتوى التلفزيوني",
                 "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/plugins/mytranslator_1.74.ipk",
                 "image": ""
-           },
-                    {
-                   
-                        "name": "Fox-Anis-ahmad yahia-Quran",
-                        "description": "صوتيات شاملة فوكس- انيس - احمد يحيى - اذاعة القران الكريم",
-                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/audio/Fox-Anis-ahmad%20yahia-Quran.sh",
-                        "image": ""
-						}
-                ]
             },
             {
-                "name": "plugins-media-iptv",
-                "items": [
-                    {
-                        "name": "cord_cutter_portal",
-                        "description": "بورتال بلجن xstreamity مع صلاحيىة الانتهاء",
-                        "file": "https://raw.githubusercontent.com/wwwgoper77-wq/MohamedStore/main/tools/portals/cord_cutter_portal.sh",
-                        "image": ""
-                 
-                    },
-                    {
                 "name": "FootOnSat",
                 "description": "جدول مباريات اليوم والقنوات الناقلة والمعلقين والترددات مباشرة",
                 "file": "https://github.com/wwwgoper77-wq/MohamedStore/releases/download/v1.0/FootOnSat.plugin.zip",
