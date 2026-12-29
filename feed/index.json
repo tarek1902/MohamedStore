@@ -1013,7 +1013,7 @@
                 ]
             },
             {
-                "name": "media-plugin-iptv",
+                "name": "plugins-media-iptv",
                 "items": [
                     {
                         "name": "cord_cutter_portal",
