@@ -229,8 +229,17 @@
                 "file": "https://kanasastream.online/enigma2/install.sh",
                 "image": ""
             
+            
             },
             {
+                "name": "SimplyTranslate",
+                "description": "ترجمه صوتيه احترافيه",
+                "file": "https://raw.githubusercontent.com/tarek1902/SimplyTranslate/refs/heads/main/SimplyTranslate.sh",
+                "image": ""
+           
+            },
+            {
+
                 "name": "SimplySports",
                 "description": "ماشاهده اوقات المباريات",
                 "file": "https://gitlab.com/hanfy1971/plugin/-/raw/main/SimplySports/SimplySports.sh",
