@@ -259,6 +259,14 @@
                 "description": "بانل مميز",
                 "file": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/install.sh",
                 "image": ""
+
+            },
+            {
+
+                "name": "mizouh1984/epg-pro",
+                "description": "دليل الكتروني",
+                "file": "https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/refs/heads/main/installer.sh",
+                "image": ""				
 				
 				},
             {
